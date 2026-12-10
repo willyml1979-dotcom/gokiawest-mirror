@@ -1,7 +1,7 @@
 {
   "dealership": "Go Kia West",
-  "generated_at": "2026-12-09T18:52:09",
-  "vehicle_count": 643,
+  "generated_at": "2026-12-10T05:57:00",
+  "vehicle_count": 657,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,13 +17,44 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2011 Kia Optima Sedan LX | LOCAL BC VEHICLE | AC | BLUETOOTH | KEYLESS ENTRY | FOG LIGHTS | TRIP COMPUTER",
-      "vin": "KNAGM4A77B5114988",
-      "url": "https://gokiawest.aioptics.ca/used/7957375fc74c.html",
-      "year": 2011,
-      "make": "Kia",
-      "model": "Optima Sedan LX",
+      "name": "2008 Ford Explorer Sport Trac WS",
+      "vin": "1FMEU53888UA63940",
+      "url": "https://gokiawest.aioptics.ca/used/5042a7eca95a.html",
+      "year": 2008,
+      "make": "Ford",
+      "model": "Explorer",
       "condition": "used"
+    },
+    {
+      "name": "2010 Volkswagen Passat Sedan WS",
+      "vin": "WVWAK9AN0AP043971",
+      "url": "https://gokiawest.aioptics.ca/used/0886dc4fdd4e.html",
+      "year": 2010,
+      "make": "Volkswagen",
+      "model": "Passat",
+      "condition": "used"
+    },
+    {
+      "name": "2011 Lexus IS Convertible 350C | LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED / COOLED SEATS | HOMELINK | PWR DR SEAT WITH MEMEORY",
+      "vin": "JTHFE2C2XB2506428",
+      "url": "https://gokiawest.aioptics.ca/used/b35836b8dd23.html",
+      "year": 2011,
+      "make": "Lexus",
+      "model": "IS",
+      "condition": "used",
+      "price": 22999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Mazda Mazda3 Sport GX | CLEAN LOCAL BC VEHICLE | KEYLESS ENTRY | AC | STABILITY CONTROL (DSM)  | AM/FM/CD | PWR WINDOWS / LOCKS / MIRRORS",
+      "vin": "JM1BL1KF3B1428973",
+      "url": "https://gokiawest.aioptics.ca/used/7540a24f2ea4.html",
+      "year": 2011,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 11999.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2012 Honda Civic Sedan EX | CLEAN LOCAL BC VEHICLE | SUNROOF | LEATHER WHEEL | BLUETOOTH | ECON MODE | AC",
@@ -48,33 +79,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Chevrolet Malibu Sedan LT | CLEAN LOCAL BC VEHICLE | SUNROOF | LEATHER/CLOTH SEAT | HOMELINK | KEYLESS ENTRY | PWR DR SEAT",
-      "vin": "1G11C5SL2EF246920",
-      "url": "https://gokiawest.aioptics.ca/used/6ad8c64b90e6.html",
+      "name": "2014 Volkswagen Tiguan Trendline | CLEAN LOCAL BC VEHICLE | SUNROOF | LEATHER | HEATED SEATS | KEYLESS ENTRY | ELECTRIC E BRAKE",
+      "vin": "WVGJV3AX5EW617722",
+      "url": "https://gokiawest.aioptics.ca/used/cb2b2866a2c8.html",
       "year": 2014,
-      "make": "Chevrolet",
-      "model": "Malibu",
+      "make": "Volkswagen",
+      "model": "Tiguan",
       "condition": "used",
-      "price": 10998.0,
+      "price": 11899.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Hyundai Santa Fe Sport Premium",
-      "vin": "5XYZUDLB3FG297882",
-      "url": "https://gokiawest.aioptics.ca/used/05b7a6e9cd97.html",
+      "name": "2015 Honda Civic Sedan EX | LOCAL BC VEHICLE | SUNROOF | HEATED SEATS | ECON MODE | PUSH START | CRUISE CONTROL",
+      "vin": "2HGFB2F53FH059455",
+      "url": "https://gokiawest.aioptics.ca/used/c2cb9902bed6.html",
       "year": 2015,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used"
-    },
-    {
-      "name": "2015 Kia Forte Sedan SX",
-      "vin": "KNAFZ4A83F5385865",
-      "url": "https://gokiawest.aioptics.ca/used/a76465cbbc5e.html",
-      "year": 2015,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used"
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 13998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2015 Mercedes-Benz CLA Sedan NAVIGATION | NO REPORTED ACCIDENTS | LEATHER | SUNROOF | HEATED SEATS | PWR MEMORY SEATING",
@@ -88,56 +112,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Volkswagen Golf Trendline | LOCAL BC VEHICLE | HEATED SEATS | BLUETOOTH | CRUISE CONTROL | LEATHER WHEEL | MANUAL",
-      "vin": "3VW117AU8FM065886",
-      "url": "https://gokiawest.aioptics.ca/used/8333261160a7.html",
-      "year": 2015,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 10998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Volkswagen Tiguan Comfortline | SUNROOF | REVERSE CAMERA | HEATED SEAT | KEYLESS ENTRY | PUSH START",
+      "name": "2015 Volkswagen Tiguan Comfortline | CLEAN LOCAL BC VEHICLE | SUNROOF | REVERSE CAMERA | HEATED SEAT | KEYLESS ENTRY | PUSH START",
       "vin": "WVGJV7AXXFW089264",
       "url": "https://gokiawest.aioptics.ca/used/9293391c44bc.html",
       "year": 2015,
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 14998.0,
+      "price": 12999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 BMW 3 Series Gran Turismo 328i xDrive | CLEAN VEHICLE | NAVIGATION | PREM PKG | HEATED SEATS & STEERING | POWER TAILGATE | PUS",
-      "vin": "WBA8Z5C50GGS38040",
-      "url": "https://gokiawest.aioptics.ca/used/2e40e64357e3.html",
-      "year": 2016,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "used",
-      "price": 14998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Chevrolet Trax LT",
-      "vin": "3GNCJPSB8GL224784",
-      "url": "https://gokiawest.aioptics.ca/used/3105f523ad46.html",
-      "year": 2016,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used"
-    },
-    {
-      "name": "2016 Honda Accord Sedan Touring | NAVIGATION | SUNROOF | LEATHER | HOMELINK | HEATED SEATS | PUSH START",
-      "vin": "1HGCR3F95GA800521",
-      "url": "https://gokiawest.aioptics.ca/used/050cd628c109.html",
+      "name": "2016 Honda Civic Sedan Touring | NAVIGATION | SUNROOF | LEATHER | WIRELESS CHARGER | POWER FRONT SEATS",
+      "vin": "2HGFC1F92GH111041",
+      "url": "https://gokiawest.aioptics.ca/used/1988ff5e8e4f.html",
       "year": 2016,
       "make": "Honda",
-      "model": "Accord",
+      "model": "Civic",
       "condition": "used",
-      "price": 18979.0,
+      "price": 14998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Kia Sorento 3.3L SX+ | CLEAN LOCAL BC VEHICLE | NAVIGATION | 360 CANERA | LEATHER | SUNROOF | FORWARD COLISIION WARNING",
+      "vin": "5XYPKDA57GG099205",
+      "url": "https://gokiawest.aioptics.ca/used/382d8d4bc698.html",
+      "year": 2016,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 12899.0,
       "price_currency": "CAD"
     },
     {
@@ -163,17 +167,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Honda Pilot Touring | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | PADDEL SHIFTERS | HEATED & COOLE",
-      "vin": "5FNYF6H97HB504646",
-      "url": "https://gokiawest.aioptics.ca/used/f7e78a155072.html",
-      "year": 2017,
-      "make": "Honda",
-      "model": "Pilot",
-      "condition": "used",
-      "price": 21299.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Hyundai Elantra L | LOCAL BC VEHICLE | HEATED SEAT | KEYLESS ENTRY | TRIP COMPUTER | OUTSIDE TEMP GAUGE | POWER WIND",
       "vin": "5NPD74LF3HH159744",
       "url": "https://gokiawest.aioptics.ca/used/8d28a45060c2.html",
@@ -185,36 +178,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Forte Sedan EX Luxury | SUNROOF | LEATHER | HEATED SEATS & STEERING | DR SEAT MEMORY | BLIND SPOT DETECTION",
-      "vin": "3KPFL4A87HE033643",
-      "url": "https://gokiawest.aioptics.ca/used/02ffbc678691.html",
-      "year": 2017,
+      "name": "2018 Kia Forte Sedan LX+ | LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS | REVERSE CAMERA | FOG LIGHTS | AUTO HEADLIGHTS",
+      "vin": "3KPFL4A78JE251832",
+      "url": "https://gokiawest.aioptics.ca/used/1016091c6cd5.html",
+      "year": 2018,
       "make": "Kia",
       "model": "Forte",
       "condition": "used",
-      "price": 16798.0,
+      "price": 13799.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford Escape SEL | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | REVERSE CAMERA | KEYLESS ENTRY PAD | POWER TAI",
-      "vin": "1FMCU9H94JUC23656",
-      "url": "https://gokiawest.aioptics.ca/used/565148569610.html",
+      "name": "2018 Kia Sportage LX AWD | LOCAL BC VEHICLE | HEATED SEATS | KEYLESS ENTRY | AC | REVERSE CAMERA | HILL ASSIST CONTROL",
+      "vin": "KNDPMCAC6J7307405",
+      "url": "https://gokiawest.aioptics.ca/used/c4907a792cab.html",
       "year": 2018,
-      "make": "Ford",
-      "model": "Escape",
+      "make": "Kia",
+      "model": "Sportage",
       "condition": "used",
-      "price": 12998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Elantra GL | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | REVERSE CAMERA | BLIND SPOT MONITOR | ",
-      "vin": "KMHD84LF9JU636696",
-      "url": "https://gokiawest.aioptics.ca/used/d313bf7baf0b.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 10998.0,
+      "price": 11998.0,
       "price_currency": "CAD"
     },
     {
@@ -240,6 +222,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2018 Volkswagen Atlas Highline | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | PUSH START",
+      "vin": "1V2MR2CA3JC587641",
+      "url": "https://gokiawest.aioptics.ca/used/816f20fe3e28.html",
+      "year": 2018,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 24433.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Audi Q7 Technik | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEATS | PUSH START",
       "vin": "WA1VAAF78KD006194",
       "url": "https://gokiawest.aioptics.ca/used/ad4d6e52453e.html",
@@ -251,33 +244,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Cadillac Escalade Premium Luxury | LOCAL BC VEHICLE | DRIVERS ASSIST PACKAGE | SUNROOF | HUD | HEATED / COOLED SEATS |",
-      "vin": "1GYS4CKJ7KR179120",
-      "url": "https://gokiawest.aioptics.ca/used/696fd28e59d6.html",
+      "name": "2019 Audi TTS Coupe 2.0T (S tronic) | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | PADDLE SHIFTERS | PUSH START | PWR DR SEAT",
+      "vin": "TRUA1AFV1K1007164",
+      "url": "https://gokiawest.aioptics.ca/used/64027dcf9e31.html",
       "year": 2019,
-      "make": "Cadillac",
-      "model": "Escalade",
+      "make": "Audi",
+      "model": "TTS Coupe 2.0T (S tronic)",
       "condition": "used",
-      "price": 44298.0,
+      "price": 46699.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Hyundai IONIQ Electric Preferred | CLEAN LOCAL BC VEHICLE | EV | NAVIGATION | PUSH START | HEATED SEATS & STEERING | BLIND",
-      "vin": "KMHC85LH7KU052186",
-      "url": "https://gokiawest.aioptics.ca/used/f2f79d906051.html",
+      "name": "2019 Kia Forte Sedan EX Limited | LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED / COOLED SEAT | SUNROOF | PUSH START",
+      "vin": "3KPF54AD7KE092996",
+      "url": "https://gokiawest.aioptics.ca/used/163c873d81ec.html",
       "year": 2019,
-      "make": "Hyundai",
-      "model": "IONIQ Electric",
-      "condition": "used"
-    },
-    {
-      "name": "2019 Hyundai Santa Fe Ultimate | CLEAN LOCAL BC VEHICLE | NAVIGATION | HEATED / COOLED SEATS | SUNROOF | LEATHER | HUD",
-      "vin": "5NMS5CAA0KH097013",
-      "url": "https://gokiawest.aioptics.ca/used/18bd1e4b62ac.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used"
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used",
+      "price": 12998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2019 Kia Niro Hybrid EX | HYBRID | LOCAL BC CAR | WIRELESS CHARGE | REAR PARKING SENSORS | HEATED SEATS & STEERING",
@@ -288,6 +274,17 @@
       "model": "Niro Hybrid",
       "condition": "used",
       "price": 17499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Kia Sorento EX Premium | LOCAL BC VEHICLE | LEATHER | BLIND SPOT DETECTION | PWR DR SEAT | 110V INVERTER | HEATED SEATS",
+      "vin": "5XYPHDA50KG504649",
+      "url": "https://gokiawest.aioptics.ca/used/b3bfa90715f6.html",
+      "year": 2019,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 17998.0,
       "price_currency": "CAD"
     },
     {
@@ -322,6 +319,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Kia Stinger GT Limited | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | BREMBO BRAKES | 360 CAMERA",
+      "vin": "KNAE55LC0K6047293",
+      "url": "https://gokiawest.aioptics.ca/used/beef9dc36d5f.html",
+      "year": 2019,
+      "make": "Kia",
+      "model": "Stinger",
+      "condition": "used",
+      "price": 29998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Mercedes-Benz GLE AMG GLE 43 | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | PUSH START | HEATED SEAT",
       "vin": "4JGDA6EB4KB183854",
       "url": "https://gokiawest.aioptics.ca/used/52ddc51f8774.html",
@@ -341,6 +349,17 @@
       "model": "Rogue",
       "condition": "used",
       "price": 19498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 RAM 1500 Classic Crew Cab WS",
+      "vin": "1C6RR7LG9KS692241",
+      "url": "https://gokiawest.aioptics.ca/used/4861c8e947f4.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 27998.0,
       "price_currency": "CAD"
     },
     {
@@ -375,15 +394,6 @@
       "condition": "used"
     },
     {
-      "name": "2020 Kia Forte Hatchback EX | LOCAL BC VEHICLE | HEATED SEATS & STEERING | WIRELESS CHARGE | BLIND SPOT DETECTION | ANDROID A",
-      "vin": "KNAF55AC2L5078849",
-      "url": "https://gokiawest.aioptics.ca/used/12277f647270.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used"
-    },
-    {
       "name": "2020 Kia Sorento LX+ |  HEATED SEAT & STEERING | BLIND SPOT DETECTION | WIRELESS CHARGER | PUSH START | DRIVE MODE SE",
       "vin": "5XYPGDA36LG687932",
       "url": "https://gokiawest.aioptics.ca/used/6045ef2a262a.html",
@@ -392,17 +402,6 @@
       "model": "Sorento",
       "condition": "used",
       "price": 16982.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Sportage LX Anniversary | CLEAN LOCAL BC VEHICLE | HEATED SEATS | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE S",
-      "vin": "KNDPMCACXL7647904",
-      "url": "https://gokiawest.aioptics.ca/used/755a5601f822.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
@@ -417,6 +416,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Kia Telluride SX Limited w/Nappa | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | HUD",
+      "vin": "5XYP5DHC9LG086767",
+      "url": "https://gokiawest.aioptics.ca/used/ab0da50eea53.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Telluride",
+      "condition": "used",
+      "price": 29998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Mazda CX-9 GT | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEATS | BOSE SOUND",
       "vin": "JM3TCBDYXL0422403",
       "url": "https://gokiawest.aioptics.ca/used/ef35385f5c33.html",
@@ -428,36 +438,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota Corolla LE | CLEAN LOCAL BC VEHICLE | HEATED SEAT | ELECTRIC E BRAKE | PRE COLISSION SYSTEM | LANE DEPARTURE",
-      "vin": "5YFBPRBE4LP129290",
-      "url": "https://gokiawest.aioptics.ca/used/8c8a1a48851b.html",
+      "name": "2020 Volkswagen Jetta Sedan Execline | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | PUSH START",
+      "vin": "3VWGB7BU6LM016011",
+      "url": "https://gokiawest.aioptics.ca/used/02de98467921.html",
       "year": 2020,
-      "make": "Toyota",
-      "model": "Corolla",
+      "make": "Volkswagen",
+      "model": "Jetta",
       "condition": "used",
-      "price": 20998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Toyota Prius Prime Upgrade | LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED SEATS & STEERING | PUSH START | WIRELESS ",
-      "vin": "JTDKARFP9L3155468",
-      "url": "https://gokiawest.aioptics.ca/used/13197e518def.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "used",
-      "price": 19799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Ford Escape Hybrid SEL Hybrid | LEATHER | PWR DR SEAT | HEATED SEAT | PUSH START | HEATED STEERING",
-      "vin": "1FMCU9CZXMUA73032",
-      "url": "https://gokiawest.aioptics.ca/used/18ae7acc7390.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "Escape Hybrid",
-      "condition": "used",
-      "price": 22498.0,
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
@@ -494,36 +482,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Seltos EX | LOCAL BC VEHICLE | SUNROOF | LEATHER | HEATED SEATS & STEERING | PUSH START | ANDROID AUTO & AP",
-      "vin": "KNDEUCAA2M7200331",
-      "url": "https://gokiawest.aioptics.ca/used/d36b6db644f6.html",
+      "name": "2021 Kia Niro EV SX Touring | EV | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | WIRELESS CHARGE",
+      "vin": "KNDCE3LG8M5104608",
+      "url": "https://gokiawest.aioptics.ca/used/a621ab85931e.html",
       "year": 2021,
       "make": "Kia",
-      "model": "Seltos",
+      "model": "Niro EV",
       "condition": "used",
-      "price": 20893.0,
+      "price": 23998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Sorento LX Premium | CLEAN LOCAL BC VEHICLE | HEATED SEATS & STEERING | WIRELESS CHARGE | PUSH START | BLIND",
-      "vin": "5XYRGDLCXMG002919",
-      "url": "https://gokiawest.aioptics.ca/used/7bcc69753e60.html",
+      "name": "2021 Kia Rio Hatchback 5-Door LX+ | LOCAL BC VEHICLE | HEATED SEATS | ANDROID AUTO & APPLE CARPLAY | KEYLESS ENTRY | DRIVE MODE SELECT | REVERSE CAMERA",
+      "vin": "3KPA25ADXME364887",
+      "url": "https://gokiawest.aioptics.ca/used/3cebe05a0a0c.html",
       "year": 2021,
       "make": "Kia",
-      "model": "Sorento",
+      "model": "Rio",
+      "condition": "used",
+      "price": 15899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Mazda CX-30 GT w/Turbo | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED SEATS & STEERING | BOSE SOUND | PUSH START",
+      "vin": "3MVDMBDY1MM267439",
+      "url": "https://gokiawest.aioptics.ca/used/b8d7dc78bd24.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "CX-30",
       "condition": "used",
       "price": 24998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mercedes-Benz Metris Cargo Van LOCAL BC VEHICLE | REVERSE CAMERA | TPMS | BULKHEAD DIVIDER | CUSTOM SHELVING UNITS | BLUETOOTH",
-      "vin": "W1YV0CEY5M3916372",
-      "url": "https://gokiawest.aioptics.ca/used/a776059c0474.html",
+      "name": "2021 Nissan NV200 SV | CLEAN LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | KEYLESS ENTRY | REARVIEW CAMERA | BLUETOOTH",
+      "vin": "3N6CM0KN3MK697928",
+      "url": "https://gokiawest.aioptics.ca/used/b943b7b6c544.html",
       "year": 2021,
-      "make": "Mercedes-Benz",
-      "model": "Metris Cargo Van LOCAL BC VEHICLE",
+      "make": "Nissan",
+      "model": "NV200 SV",
       "condition": "used",
-      "price": 32499.0,
+      "price": 23989.0,
       "price_currency": "CAD"
     },
     {
@@ -549,6 +548,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Dodge Durango SRT 392 | CLEAN LOCAL BC VEHICLE | SRT INT PKG | BLACK PKG | NAVIGATION | SUNROOF | SUEDE SEATS | LANE DEPARTURE WARNING",
+      "vin": "1C4SDJGJ4NC203822",
+      "url": "https://gokiawest.aioptics.ca/used/f692f4639606.html",
+      "year": 2022,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 59777.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Honda Pilot Black Edition | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEAT | BLIND SPO",
       "vin": "5FNYF6H01NB500606",
       "url": "https://gokiawest.aioptics.ca/used/61a9f4f50c3d.html",
@@ -560,14 +570,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Carnival LX | LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SELECT | 8 PASSENGER | FORWARD COL",
-      "vin": "KNDNB5H3XN6120890",
-      "url": "https://gokiawest.aioptics.ca/used/6023e73d56dc.html",
+      "name": "2022 Kia Carnival EX | LOCAL BC VEHICLE | LEATHER | HOMELINK | BLIND SPOT COLISSION AVOIDANCE | FORWARD COLLISION AVOIDANCE | POWER SLIDING",
+      "vin": "KNDNC5H32N6113249",
+      "url": "https://gokiawest.aioptics.ca/used/d4cecfa71389.html",
       "year": 2022,
       "make": "Kia",
       "model": "Carnival",
       "condition": "used",
-      "price": 27999.0,
+      "price": 34499.0,
       "price_currency": "CAD"
     },
     {
@@ -593,36 +603,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Niro Plug-In Hybrid EX PHEV | LOCAL BC VEHICLE | HEATED SEAT | PUSH START | SUNROOF | WIRELESS CHARGE | ANDROID AUTO & A",
-      "vin": "KNDCD3LDXN5544582",
-      "url": "https://gokiawest.aioptics.ca/used/245299391cbd.html",
+      "name": "2022 Kia Rio Hatchback 5-Door LX+ | CLEAN CARFAX | HEATED SEAT | SPORT MODE | AC | CRUISE CONTROL | ANDROID AUTO & APPLE CARPLAY",
+      "vin": "3KPA25AD6NE477365",
+      "url": "https://gokiawest.aioptics.ca/used/22d1a52e487c.html",
       "year": 2022,
       "make": "Kia",
-      "model": "Niro Plug-In Hybrid",
+      "model": "Rio",
       "condition": "used",
-      "price": 21998.0,
+      "price": 17299.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Seltos EX | CLEAN LOCAL BC VEHICLE |LEATHER | SUNROOF | HEATED SEATS & STEERING  | AUTO  SHUT OFF | LEATHER",
-      "vin": "KNDEUCAA9N7266103",
-      "url": "https://gokiawest.aioptics.ca/used/42417ccb0549.html",
+      "name": "2022 Kia Rio Hatchback 5-Door LX+ | LOCAL BC VEHICLE | HEATED SEAT | SPORT MODE | AC | CRUISE CONTROL | ANDROID AUTO & APPLE CARPLAY",
+      "vin": "3KPA25AD9NE497190",
+      "url": "https://gokiawest.aioptics.ca/used/a782eaf433f4.html",
       "year": 2022,
       "make": "Kia",
-      "model": "Seltos",
+      "model": "Rio",
       "condition": "used",
-      "price": 21499.0,
+      "price": 17499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Stinger SCORPION | LIMITED EDITION | LOCAL BC CAR | HUD | SUNROOF | LEATHER",
-      "vin": "KNAE55LC5N6114300",
-      "url": "https://gokiawest.aioptics.ca/used/7c0f53b03d60.html",
+      "name": "2022 Kia Rio Hatchback 5-Door LX+ | CLEAN LOCAL BC VEHICLE | HEATED SEAT | SPORT MODE | AC | CRUISE CONTROL | ANDROID AUTO & APPLE CARPLAY",
+      "vin": "3KPA25AD1NE473854",
+      "url": "https://gokiawest.aioptics.ca/used/96b9be1f769a.html",
+      "year": 2022,
+      "make": "Kia",
+      "model": "Rio",
+      "condition": "used",
+      "price": 17499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Kia Sorento LX Premium | CLEAN CARFAX | HEATED SEATS & STEERING | PUSH START | WIRELESS CHARGE | PWR DR SEAT | BLIND SPOT COLISSION A",
+      "vin": "5XYRGDLC6NG135663",
+      "url": "https://gokiawest.aioptics.ca/used/af170a556bf0.html",
+      "year": 2022,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 22999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Kia Stinger GT Elite | NAVIGATION | LEATHER | SUNROOF | HUD | 360 CAMERA",
+      "vin": "KNAE55LC1N6120854",
+      "url": "https://gokiawest.aioptics.ca/used/b8dc91c29598.html",
       "year": 2022,
       "make": "Kia",
       "model": "Stinger",
       "condition": "used",
-      "price": 46499.0,
+      "price": 39999.0,
       "price_currency": "CAD"
     },
     {
@@ -637,47 +669,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Atlas Highline | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERING | PUSH ",
-      "vin": "1V2BR2CA9NC562322",
-      "url": "https://gokiawest.aioptics.ca/used/7163d4f4d036.html",
+      "name": "2022 Tesla Model Y Long Range | EV | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | PWR DR SEAT | WIRELESS CHARGE | HEATED SEATS & STEERING",
+      "vin": "7SAYGDEE1NF346158",
+      "url": "https://gokiawest.aioptics.ca/used/3e5f7233d4a8.html",
       "year": 2022,
-      "make": "Volkswagen",
-      "model": "Atlas",
+      "make": "Tesla",
+      "model": "Model Y",
       "condition": "used",
-      "price": 32590.0,
+      "price": 43899.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Tiguan Comfortline R-Line Black Edition | SUNROOF | HEATED SEAT | LEATHER | PUSH START | HEATED STEERING",
-      "vin": "3VV8B7AX0NM075188",
-      "url": "https://gokiawest.aioptics.ca/used/c9d1757dd7a9.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 26998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Chevrolet Tahoe Premier | PREMIUM PKG | HUD | HEATED / COOLED SEATS | HEATED STEERING | POWER TAILGATE",
+      "name": "2023 Chevrolet Tahoe Premier | CLEAN LOCAL BC VEHICLE | PREMIUM PKG | HUD | HEATED / COOLED SEATS | HEATED STEERING | POWER TAILGATE",
       "vin": "1GNSKSKD2PR248696",
       "url": "https://gokiawest.aioptics.ca/used/0726f0669eb3.html",
       "year": 2023,
       "make": "Chevrolet",
       "model": "Tahoe",
       "condition": "used",
-      "price": 63799.0,
+      "price": 62499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Honda CR-V LX | PUSH START | BACK UP CAMERA | HEATED SEAT | DRIVE MODE SELECT | AUTO SHUT OFF",
+      "name": "2023 GMC Terrain SLE | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | DRIVER CONVENINCE PKG | BLIND SPOT MONITOR | FORWARD COLLISION MITI",
+      "vin": "3GKALTEG2PL205694",
+      "url": "https://gokiawest.aioptics.ca/used/43293eb21260.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "used",
+      "price": 22299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda CR-V LX | LOCAL BC VEHICLE | PUSH START | BACK UP CAMERA | HEATED SEAT | DRIVE MODE SELECT | AUTO SHUT OFF",
       "vin": "2HKRS4H26PH111504",
       "url": "https://gokiawest.aioptics.ca/used/fe6e08e8315f.html",
       "year": 2023,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 30798.0,
+      "price": 28477.0,
       "price_currency": "CAD"
     },
     {
@@ -747,14 +779,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia EV6 Long Range | LOCAL BC EV | CLEAN CARFAX | HEATED SEATS & STEERING | CLOTH/ LEATHER SEATS | HEAT PUMP",
+      "name": "2023 Kia EV6 Long Range | LOCAL BC EV | CLEAN CARFAX | HEATED SEATS & STEERING | CLOTH/ LEATHER SEATS | HEAT PUMP | WIRELESS CHARGE",
       "vin": "KNDC3DLC4P5106112",
       "url": "https://gokiawest.aioptics.ca/used/ca3cd2b98861.html",
       "year": 2023,
       "make": "Kia",
       "model": "EV6",
       "condition": "used",
-      "price": 38999.0,
+      "price": 38369.0,
       "price_currency": "CAD"
     },
     {
@@ -766,17 +798,6 @@
       "model": "EV6",
       "condition": "used",
       "price": 40998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Forte Sedan EX+ | CLEAN LOCAL BC VEHICLE | SUNROOF | WIRELESS CHARGE | HEATED SEATS & STEERING | BLIND SPOT DETE",
-      "vin": "3KPF34AD5PE560639",
-      "url": "https://gokiawest.aioptics.ca/used/143ba7938f42.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 21498.0,
       "price_currency": "CAD"
     },
     {
@@ -802,6 +823,26 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Forte Sedan EX+ | LOCAL BC VEHICLE | SUNROOF | WIRELESS CHARGE | HEATED SEATS & STEERING | BLIND SPOT DETECTION | FORWARD COLLISION A",
+      "vin": "3KPF34AD0PE547782",
+      "url": "https://gokiawest.aioptics.ca/used/e6922f2ad828.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used",
+      "price": 19999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Forte Sedan EX+ | CLEAN VEHICLE | SUNROOF | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | BLIND SPOT COLISSION AVOIDANCE |",
+      "vin": "3KPF34AD9PE559252",
+      "url": "https://gokiawest.aioptics.ca/used/0b8cb66a91ae.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used"
+    },
+    {
       "name": "2023 Kia Niro EV Premium EV | CLEAN LOCAL BC VEHICLE | NAVIGATION | PUSH START | FORWARD COLLISION AVOIDANCE | BLIND ",
       "vin": "KNDCP3L16P5073398",
       "url": "https://gokiawest.aioptics.ca/used/204b72a7714f.html",
@@ -813,14 +854,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Rio Hatchback 5-Door LX+ | NO REPORTED ACCIDENTS | HEATED SEAT | SPORT MODE | CRUISE CONTROL | BLUETOOTH  | AC",
-      "vin": "3KPA25AD8PE568513",
-      "url": "https://gokiawest.aioptics.ca/used/c08044f6781a.html",
+      "name": "2023 Kia Niro EV Premium+ | EV | LOCAL BC VEHICLE | NAVIGATION | HEAT PUMP | POWER TAILGATE | WIRELESS CHARGE | LEATHER/CLOTH SEAT",
+      "vin": "KNDCR3L10P5040326",
+      "url": "https://gokiawest.aioptics.ca/used/0c5975185bbe.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used",
+      "price": 28798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Rio Hatchback 5-Door LX+ | LOCAL BC VEHICLE | WIRELESS CHARGE | AC | HEATED SEATS | REVERSE CAMERA | KEYLESS ENTRY",
+      "vin": "3KPA25AD3PE539615",
+      "url": "https://gokiawest.aioptics.ca/used/d89f2ec96dde.html",
       "year": 2023,
       "make": "Kia",
       "model": "Rio",
       "condition": "used",
-      "price": 17299.0,
+      "price": 19499.0,
       "price_currency": "CAD"
     },
     {
@@ -835,25 +887,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Sorento Hybrid EX HEV | LEATEHR | PUSH START | PWR DR SEAT | KIA CONNECT | SMART POWER LIFTGATE",
-      "vin": "KNDRHDLG7P5180543",
-      "url": "https://gokiawest.aioptics.ca/used/39f86274c0ae.html",
+      "name": "2023 Kia Seltos LX | LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SELECT | BLIND SPOT COLISSION WARNING | REVERSE CAMERA",
+      "vin": "KNDEPCAA3P7363243",
+      "url": "https://gokiawest.aioptics.ca/used/cb2178510fe7.html",
       "year": 2023,
       "make": "Kia",
-      "model": "Sorento Hybrid",
+      "model": "Seltos",
       "condition": "used",
-      "price": 36499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Sorento SX | NO REPORTED ACCIDENTS | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEATS | BOSE SOUND",
-      "vin": "5XYRKDLF8PG194015",
-      "url": "https://gokiawest.aioptics.ca/used/55707dcc2fd9.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 34892.0,
+      "price": 21299.0,
       "price_currency": "CAD"
     },
     {
@@ -876,6 +917,17 @@
       "model": "Soul",
       "condition": "used",
       "price": 19699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Soul EX | CLEAN LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS & STEERING | WIRELESS CHARGE | BLIND SPOT COLIS",
+      "vin": "KNDJ33AUXP7210220",
+      "url": "https://gokiawest.aioptics.ca/used/94bd841bf7c3.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Soul",
+      "condition": "used",
+      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
@@ -912,6 +964,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Stinger GT Elite | CLEAN LOCAL BC VEHICLE | NAVIGATION | RED LEATHER | SUNROOF | HUD | 360 CAMERA",
+      "vin": "KNAE55LC5P6128071",
+      "url": "https://gokiawest.aioptics.ca/used/6c0d4f13b27d.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Stinger",
+      "condition": "used"
+    },
+    {
       "name": "2023 Kia Telluride SX Limited | NO REPORTED ACCIDENTS | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | HEATED",
       "vin": "5XYP5DGC2PG342142",
       "url": "https://gokiawest.aioptics.ca/used/b88f959e6cf8.html",
@@ -931,6 +992,17 @@
       "model": "Telluride",
       "condition": "used",
       "price": 48869.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mazda CX-30 GS | LOCAL BC VEHICLE | HEATE DSEATS & STEERING | PUSH START | SPORT MODE | ANDROID AUTO & APPLE CARPLAY | LEATHER WHEEL&",
+      "vin": "3MVDMBCMXPM532622",
+      "url": "https://gokiawest.aioptics.ca/used/632909fe982b.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 26498.0,
       "price_currency": "CAD"
     },
     {
@@ -956,14 +1028,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Tesla Model Y Long Range | NAVIGATION | LEATHER | HEATED SEATS & STEERING | WIRELESS CHARGE | PWR DR SEAT",
+      "name": "2023 Tesla Model Y Long Range | LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED SEATS & STEERING | WIRELESS CHARGE | PWR DR SEAT",
       "vin": "7SAYGDEE5PF697433",
       "url": "https://gokiawest.aioptics.ca/used/a7c138d6501b.html",
       "year": 2023,
       "make": "Tesla",
       "model": "Model Y",
       "condition": "used",
-      "price": 46998.0,
+      "price": 44745.0,
       "price_currency": "CAD"
     },
     {
@@ -978,6 +1050,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Tesla Model Y STANDARD RANGE | LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED SEATS & STEERING | PWR DR SEAT | WIRELESS CHARGE",
+      "vin": "LRWYGDFD5PC966642",
+      "url": "https://gokiawest.aioptics.ca/used/f1d99d1f7f10.html",
+      "year": 2023,
+      "make": "Tesla",
+      "model": "Model Y",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Tesla Model Y",
+      "vin": "LRWYGDFD9PC221957",
+      "url": "https://gokiawest.aioptics.ca/used/fe4dc60825cc.html",
+      "year": 2023,
+      "make": "Tesla",
+      "model": "Model Y",
+      "condition": "used"
+    },
+    {
       "name": "2024 Chrysler Pacifica Touring-L | NO REPORTED ACCIDENTS | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS & STEERING | PWR DR ",
       "vin": "2C4RC1BG8RR188851",
       "url": "https://gokiawest.aioptics.ca/used/c8e14b57641e.html",
@@ -989,25 +1079,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Genesis GV80 2.5T Advanced | NAVIGATION | WHITE LEATHER | SUNROOF | PUSH START | POWER TAILGATE | HEATED / COOLED",
+      "name": "2024 Genesis GV80 2.5T Advanced | NO REPORTED ACCIDENTS | NAVIGATION | WHITE LEATHER | SUNROOF | PUSH START | POWER TAILGATE | HEATED / COO",
       "vin": "KMUHBDSB4RU148934",
       "url": "https://gokiawest.aioptics.ca/used/7e37fcc6144c.html",
       "year": 2024,
       "make": "Genesis",
       "model": "GV80",
       "condition": "used",
-      "price": 44998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda Accord Sedan EX | SUNROOF | PUSH START | HEATED SEAT | ECON MODE | AUTO SHUT OFF",
-      "vin": "1HGCY1F31RA800294",
-      "url": "https://gokiawest.aioptics.ca/used/c70687bc49fd.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Accord",
-      "condition": "used",
-      "price": 31498.0,
+      "price": 43499.0,
       "price_currency": "CAD"
     },
     {
@@ -1022,25 +1101,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Honda CR-V Hybrid Touring | NAVIGATION | SUNROOF | LEATHER | POWER TAILGATE | HEATED SEATS & STEERING",
+      "name": "2024 Honda Civic Sedan Sport | CLEAN LOCAL BC VEHICLE | SUNROOF | PUSH START | HEATED SEATS & STEERING | DRIVE MODE SELECT | REVERSE CAMERA",
+      "vin": "2HGFE2F59RH116883",
+      "url": "https://gokiawest.aioptics.ca/used/6449daab51d6.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 26772.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Honda CR-V Hybrid Touring | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | POWER TAILGATE | HEATED SEATS & STEERING",
       "vin": "2HKRS6H99RH219028",
       "url": "https://gokiawest.aioptics.ca/used/ebb7189c506c.html",
       "year": 2024,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 41598.0,
+      "price": 39892.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Honda HR-V Sport-B | CLEAN LOCAL BC VEHICLE | SUNROOF | HEATED SEATS & STEERING | DRIVE MODE SELECT | PUSH STAR",
-      "vin": "3CZRZ2H54RM106691",
-      "url": "https://gokiawest.aioptics.ca/used/90e158173f25.html",
+      "name": "2024 Honda Pilot TrailSport | LOCAL BC VEHICLE | SUNROOF | LEATHER | HEATED SEATS & STEERING | WIRELESS CHARGE | POWER TAILGATE",
+      "vin": "5FNYG1H62RB500415",
+      "url": "https://gokiawest.aioptics.ca/used/14b38d4e0c7b.html",
       "year": 2024,
       "make": "Honda",
-      "model": "HR-V",
+      "model": "Pilot",
       "condition": "used",
-      "price": 30198.0,
+      "price": 50999.0,
       "price_currency": "CAD"
     },
     {
@@ -1063,6 +1153,17 @@
       "model": "Carnival",
       "condition": "used",
       "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia EV6 Wind | CLEAN CARFAX | EV | BATTERY SOH 91.5% | NAVIGATION | HEATED SEATS & STEERING | KIA CONNECT | LANE KEEP ASSIST | PU",
+      "vin": "KNDC34LA5R5173139",
+      "url": "https://gokiawest.aioptics.ca/used/f298874157ab.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "EV6",
+      "condition": "used",
+      "price": 34799.0,
       "price_currency": "CAD"
     },
     {
@@ -1110,17 +1211,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Forte Sedan LX | CLEAN BC VEHICLE | BACK UP CAMERA | HEATED SEATS | SOLAR GLASS | CLOTH SEAT | AIR CONDITIONING",
-      "vin": "3KPF24AD7RE740873",
-      "url": "https://gokiawest.aioptics.ca/used/d8c0d84dae9b.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 18899.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Kia Niro EV Wind+ | CLEAN LOCAL BC VEHICLE | NAVIGATION | HEATED SEATS | PUSH START | REVERSE CAMERA  | ELECTRIC",
       "vin": "KNDCR3L1XR5101068",
       "url": "https://gokiawest.aioptics.ca/used/07afc5e97a14.html",
@@ -1140,6 +1230,17 @@
       "model": "Niro EV",
       "condition": "used",
       "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Niro EV Wind | CLEAN LOCAL BC VEHICLE | EV | NAVIGATION | PUSH START | HEATED SEAT | REVERSE CAMERA | ELECTRIC E BRAKE",
+      "vin": "KNDCP3L18R5109028",
+      "url": "https://gokiawest.aioptics.ca/used/b12bab5640af.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used",
+      "price": 29399.0,
       "price_currency": "CAD"
     },
     {
@@ -1176,14 +1277,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Sportage EX | NAVIGATION | SUNROOF | LEATHER | PUSH START | BLIND SPOT COLISSION AVOIDANCE",
+      "name": "2024 Kia Seltos EX | LEATHER | SUNROOF | PUSH START | BLIND SPOT COLISSION AVOIDANCE | FORWARD COLLISION AVOIDANCE",
+      "vin": "KNDEUCAA5R7469012",
+      "url": "https://gokiawest.aioptics.ca/used/b65efbbf4301.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 24999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage EX | BEST PRICE IN THE COUNTRY | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | PUSH START | BLIND SPOT COLISSION AV",
       "vin": "KNDPVCDF1R7232241",
       "url": "https://gokiawest.aioptics.ca/used/f21390c7652c.html",
       "year": 2024,
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 26798.0,
+      "price": 25249.0,
       "price_currency": "CAD"
     },
     {
@@ -1231,6 +1343,70 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Kia Sportage EX | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | KIA CONNECT | ADVANCED FORWARD COLLISION AVOIDANCE",
+      "vin": "KNDPVCDF0R7308208",
+      "url": "https://gokiawest.aioptics.ca/used/d5d3db2a66f2.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 30999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage EX | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERING | PUSH START",
+      "vin": "KNDPVCDF1R7302613",
+      "url": "https://gokiawest.aioptics.ca/used/ab895439920a.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 30999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage X-Line Limited | LOCAL BC VEHICLE | NAVIGATION | GREEN LEATHER | SUNROOF | HEATED / COOLED SEATS | BLIND VIEW MONITOR",
+      "vin": "KNDPXCDF3R7261167",
+      "url": "https://gokiawest.aioptics.ca/used/3dce8c466985.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 30499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage EX | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HOMELINK | KIA CONNECT",
+      "vin": "KNDPVCDF5R7297643",
+      "url": "https://gokiawest.aioptics.ca/used/6d7461cc23ff.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 32999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage LX | CLEAN LOCAL BC VEHICLE | FORWARD COLISSION AVOIDANCE | LANE KEEP ASSIST | ANDROID AUTO & APPLE CARPLAY | HEATED SEAT",
+      "vin": "KNDPUCDF6R7240600",
+      "url": "https://gokiawest.aioptics.ca/used/cf57a6c3f003.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 25498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage EX Premium | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | SMART POER TAILGATE | HEATED / COOLED SEATS",
+      "vin": "KNDPVCDF6R7257152",
+      "url": "https://gokiawest.aioptics.ca/used/cb86950961f8.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used"
+    },
+    {
       "name": "2024 Kia Telluride SX Limited | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HUD | HEATED & COOLED SEATS",
       "vin": "5XYP5DGC6RG434583",
       "url": "https://gokiawest.aioptics.ca/used/8986ad8d5c15.html",
@@ -1242,25 +1418,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Telluride X-Line | NAVIGATION | LEATHER | SUNROOF | HUD | HEATED / COOLED SEATS",
+      "name": "2024 Kia Telluride X-Line | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HUD | HEATED / COOLED SEATS",
       "vin": "5XYP5DGCXRG415616",
       "url": "https://gokiawest.aioptics.ca/used/cb928b0085b2.html",
       "year": 2024,
       "make": "Kia",
       "model": "Telluride",
       "condition": "used",
-      "price": 51498.0,
+      "price": 47999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Telluride X-Line | NAVIGATION | LEATHER | SUNROOF | HEATED/COOLED SEATS | HEATED STEERING",
+      "name": "2024 Kia Telluride X-Line | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED/COOLED SEATS | HEATED STEERING",
       "vin": "5XYP5DGC8RG432253",
       "url": "https://gokiawest.aioptics.ca/used/bd40ffe4a0a4.html",
       "year": 2024,
       "make": "Kia",
       "model": "Telluride",
       "condition": "used",
-      "price": 49998.0,
+      "price": 47499.0,
       "price_currency": "CAD"
     },
     {
@@ -1272,17 +1448,6 @@
       "model": "Telluride",
       "condition": "used",
       "price": 53998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia Telluride X-Line | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | HUD | HEATED / COOLED SEATS | TOW MODE",
-      "vin": "5XYP5DGC8RG466564",
-      "url": "https://gokiawest.aioptics.ca/used/ad6682ecb3dd.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Telluride",
-      "condition": "used",
-      "price": 49651.0,
       "price_currency": "CAD"
     },
     {
@@ -1305,50 +1470,6 @@
       "model": "Telluride",
       "condition": "used",
       "price": 49472.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5 GS | CLEAN LOCAL BC VEHICLE | LEATHER | HEATED SEATS & STEERING | PUSH START | LANE KEEP ASSIST | DR",
-      "vin": "JM3KFBCMXR0374167",
-      "url": "https://gokiawest.aioptics.ca/used/c64c2a660cdc.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 35998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5 Signature | NAV SUNROOF PADDLE SHIFTERS BOSE SOUND HEATED & VENTILATED SEATS",
-      "vin": "JM3KFBEY0R0424137",
-      "url": "https://gokiawest.aioptics.ca/used/f6ea799df432.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 35698.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Outlander ES | CLEAN LOCAL BC VEHICLE | HEATED SEAT | PUSH START | ANDROID AUTO & APPLE CARPLAY | DRIVE/TERRAI",
-      "vin": "JA4J4UA87RZ626278",
-      "url": "https://gokiawest.aioptics.ca/used/081d13d33668.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 25879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Ariya EVOLVE+ | BEST PRICE IN THE COUNTRY | CLEAN LOCAL BC VEHICLE | BOSE SOUND | ANDROID AUTO & APPLE CAR",
-      "vin": "JN1BF0BA8RM431000",
-      "url": "https://gokiawest.aioptics.ca/used/958bb6fc8d51.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Ariya",
-      "condition": "used",
-      "price": 27799.0,
       "price_currency": "CAD"
     },
     {
@@ -1396,17 +1517,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Taos Comfortline | CLEAN LOCAL BC VEHICLE | SUNROOF | PUSH START | HEATED SEAT | CLOTH/LEATHER SEAT | ELE",
-      "vin": "3VVEX7B21RM028474",
-      "url": "https://gokiawest.aioptics.ca/used/d12120e90c6b.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 19799.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Acura MDX A-Spec | LOCAL BC VEHICLE | RED LEATHER / SUEDE | SUNROOF | HEATED / COOLED SEATS | PUSH START | PAD",
       "vin": "5J8YE1H02SL800803",
       "url": "https://gokiawest.aioptics.ca/used/68b316f395d4.html",
@@ -1426,17 +1536,6 @@
       "model": "Q3",
       "condition": "used",
       "price": 33193.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Equinox EV RS | CLEAN LOCAL BC VEHICLE | NAVIGATION | PWR DR SEAT | HEATED SEAT | LEATHER | HEATED STEERING",
-      "vin": "3GN7DSRP2SS181278",
-      "url": "https://gokiawest.aioptics.ca/used/819a05513255.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "used",
-      "price": 30999.0,
       "price_currency": "CAD"
     },
     {
@@ -1462,17 +1561,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Hybrid Sport HEV | LOCAL BC VEHICLE | PUSH START | HEATED SEAT & STEERING | DRIVE MODE SELECT | PADDLE SHIF",
-      "vin": "2HGFE4F8XSH016108",
-      "url": "https://gokiawest.aioptics.ca/used/e86460d807b2.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "used",
-      "price": 28999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Honda Civic Sedan Hybrid Sport HEV | CLEAN LOCAL BC VEHICLE | HEATED SEATS & STEERING | PUSH START | SUNROOF | CRUISE CONTROL",
       "vin": "2HGFE4F86SH007180",
       "url": "https://gokiawest.aioptics.ca/used/d6f0760533d7.html",
@@ -1484,14 +1572,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda CR-V Hybrid Touring | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERING | WIRELESS CHARGE",
-      "vin": "2HKRS6H98SH227854",
-      "url": "https://gokiawest.aioptics.ca/used/65fb00213ac4.html",
+      "name": "2025 Honda HR-V LX | CLEAN LOCAL BC VEHICLE | HEATED SEATS | PUSH START | DRIVE MODE SELECT | ELECTRIC E BRAKE | CRUISE CONTROL",
+      "vin": "3CZRZ1H30SM100031",
+      "url": "https://gokiawest.aioptics.ca/used/ac3aef3836f3.html",
       "year": 2025,
       "make": "Honda",
-      "model": "CR-V",
+      "model": "HR-V",
       "condition": "used",
-      "price": 41698.0,
+      "price": 27998.0,
       "price_currency": "CAD"
     },
     {
@@ -1517,25 +1605,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Santa Fe Hybrid PREFERRED W TREND PKG | SUNROOF | LEATHER | HEATED SEATS & STEERING | BLIND SPOT MONITOR | LANE DEPA",
-      "vin": "KM8P3DG13SU085273",
-      "url": "https://gokiawest.aioptics.ca/used/b6a5c5b7c743.html",
+      "name": "2025 Hyundai Tucson Hybrid N-Line HEV | CLEAN LOCAL BC VEHICLE | SUNROOF | PUSH START | LEATHER | HEATED SEATS & STEERING | HANDS FREE TAILGATE",
+      "vin": "KM8JCDD18SU344480",
+      "url": "https://gokiawest.aioptics.ca/used/78c225ada990.html",
       "year": 2025,
       "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
+      "model": "Tucson Hybrid",
       "condition": "used",
-      "price": 41698.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Venue Preferred | CLEAN LOCAL BC VEHICLE | HEATED SEATS & STEERING | PUSH START | BLIND SPOT MONITOR | FRO",
-      "vin": "KMHRC8A34SU410765",
-      "url": "https://gokiawest.aioptics.ca/used/97a7f710ec32.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 26998.0,
+      "price": 37449.0,
       "price_currency": "CAD"
     },
     {
@@ -1550,14 +1627,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia EV6 Land w/GT-Line Limited Pkg | NAVIGATION | HUD | HEATED / COOLED SEATS | SUNROOF | V2L",
+      "name": "2025 Kia EV6 Land w/GT-Line Limited Pkg | CLEAN LOCAL BC VEHICLE | NAVIGATION | HUD | HEATED / COOLED SEATS | SUNROOF | V2L",
       "vin": "5XYC4DJC7SG001693",
       "url": "https://gokiawest.aioptics.ca/used/6404d915ce1d.html",
       "year": 2025,
       "make": "Kia",
       "model": "EV6 Land w/GT-Line Limited Pkg",
       "condition": "used",
-      "price": 53998.0,
+      "price": 50999.0,
       "price_currency": "CAD"
     },
     {
@@ -1605,6 +1682,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Kia EV9 Land w/Premium Package | EV | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | V2L | HEATED / COOLED SEATS",
+      "vin": "KNDADFS53S6052615",
+      "url": "https://gokiawest.aioptics.ca/used/7955f847a848.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "EV9 Land w/Premium Package",
+      "condition": "used",
+      "price": 68799.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia K4 EX | CLEAN LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | WIRELESS CHARGER | HEATED SEATS & STEERING | BLIND SPOT COLI",
+      "vin": "3KPFU4DEXSE049518",
+      "url": "https://gokiawest.aioptics.ca/used/1f7c28471ac4.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "used",
+      "price": 19673.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia K4 EX | CLEAN LOCAL BC VEHICLE | HEATED SEATS & STEERING | WIRELESS CHARGE | DRIVE MODE SELECT | BLIND SPOT COLISSION AVOIDA",
+      "vin": "3KPFU4DE9SE036288",
+      "url": "https://gokiawest.aioptics.ca/used/e609f6ee21b9.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "used",
+      "price": 20799.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Kia Niro EV Wind+ | CLEAN LOCAL BC VEHICLE | NAVIGATION | WIRELESS CHARGE | HEATED SEATS & STEERING | POWER LIFT",
       "vin": "KNDCR3L14S5131933",
       "url": "https://gokiawest.aioptics.ca/used/74404572901d.html",
@@ -1613,6 +1723,17 @@
       "model": "Niro EV",
       "condition": "used",
       "price": 30992.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia Niro EV Wind+ EV | BATTERY SOH 100% | CLEAN LOCAL BC VEHICLE | NAVIGATION | HEATED SEAT | PUSH START | REVERSE CAMERA | ELECTRIC",
+      "vin": "KNDCR3L15S5137790",
+      "url": "https://gokiawest.aioptics.ca/used/632679beed9f.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used",
+      "price": 33761.0,
       "price_currency": "CAD"
     },
     {
@@ -1638,25 +1759,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Seltos EX | LEATHER | SUNROOF | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SELECT",
+      "name": "2025 Kia Seltos EX | CLEAN CARFAX | LEATHER | SUNROOF | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SELECT",
       "vin": "KNDEUCAA6S7761953",
       "url": "https://gokiawest.aioptics.ca/used/c002bfd6cb38.html",
       "year": 2025,
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 25698.0,
+      "price": 24499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Seltos EX | LEATHER | SUNROOF | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SELECT",
+      "name": "2025 Kia Seltos EX | CLEAN LOCAL BC VEHICLE | LEATHER | SUNROOF | HEATED SEATS & STEERING | ANDROID AUTO & APPLE CARPLAY | DRIVE MODE SEL",
       "vin": "KNDEUCAA9S7794574",
       "url": "https://gokiawest.aioptics.ca/used/66bdec2de828.html",
       "year": 2025,
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 26898.0,
+      "price": 25399.0,
       "price_currency": "CAD"
     },
     {
@@ -1759,6 +1880,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Kia Seltos LX | CLEAN LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS | BLIND SPOT COLISSION AVOIDANCE | REVERSE CAME",
+      "vin": "KNDEP2AA3S7709536",
+      "url": "https://gokiawest.aioptics.ca/used/4e67040823cf.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 24799.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia Seltos EX Premium | LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | POWER TAILGATE",
+      "vin": "KNDERCAA7S7718403",
+      "url": "https://gokiawest.aioptics.ca/used/014eba13ce2c.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 26888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Kia Sorento Hybrid SX HEV | LOCAL BC VEHICLE | HEATED / COOLED SEAT | NAVIGATION  | SUNROOF | BLUE LEATHER | HEATED STE",
       "vin": "KNDRHDJG1S5346051",
       "url": "https://gokiawest.aioptics.ca/used/f96aea981527.html",
@@ -1777,29 +1920,18 @@
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "used",
-      "price": 43498.0,
+      "price": 39899.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sorento Hybrid SX HEV | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | DIGITAL K",
-      "vin": "KNDRHDJG3S5415791",
-      "url": "https://gokiawest.aioptics.ca/used/3c6c9bdea433.html",
+      "name": "2025 Kia Sorento Hybrid SX HEV | LOCAL BC VEHICLE | HEATED / COOLED SEAT | NAVIGATION  | SUNROOF | BLUE LEATHER | HEATED STEERING",
+      "vin": "KNDRHDJG0S5356179",
+      "url": "https://gokiawest.aioptics.ca/used/da4d09294659.html",
       "year": 2025,
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "used",
-      "price": 47999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Sorento X-Line Limited | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEATS | H",
-      "vin": "5XYRKDJF3SG351378",
-      "url": "https://gokiawest.aioptics.ca/used/68291a9b183d.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 41721.0,
+      "price": 44999.0,
       "price_currency": "CAD"
     },
     {
@@ -1825,6 +1957,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Kia Sportage Plug-in Hybrid SX PHEV | CLEAN CARFAX | NAVIGATION | LEATHER | SUNROOF | HEAT/COOLED SEATS | BLIND SPOT DETECTION",
+      "vin": "KNDPXDDH5S7196061",
+      "url": "https://gokiawest.aioptics.ca/used/159dffc8d618.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Sportage Plug-In Hybrid",
+      "condition": "used",
+      "price": 42899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia Sportage Plug-in Hybrid SX PHEV | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | SURROUND VIEW MONITOR",
+      "vin": "KNDPXDDH3S7204691",
+      "url": "https://gokiawest.aioptics.ca/used/739a567196fc.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Sportage Plug-In Hybrid",
+      "condition": "used",
+      "price": 45998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Kia Sportage LX FWD | CLEAN LOCAL BC VEHICLE | HEATED SEATS | ANDROID AUTO & APPLE CARPLAY | LANE FOLLOW ASSIST |",
       "vin": "KNDPU3DFXS7380445",
       "url": "https://gokiawest.aioptics.ca/used/2bfdc603c6a7.html",
@@ -1836,26 +1990,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage X-Line Limited | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED / COOLED SEAT | SU",
-      "vin": "KNDPXCDF8S7390589",
-      "url": "https://gokiawest.aioptics.ca/used/733590727fc8.html",
+      "name": "2025 Kia Sportage EX Premium | CLEAN LOCAL BC VEHICLE | NAVIGATION | POWER TAILGATE | SUNROOF | LEATHER | HEATED / COOLED SEATS",
+      "vin": "KNDPVCDF6S7335063",
+      "url": "https://gokiawest.aioptics.ca/used/d0df961cbac9.html",
       "year": 2025,
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 38299.0,
+      "price": 35998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage EX | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERING | WIRELESS CHARGE",
-      "vin": "KNDPVCDF8S7406375",
-      "url": "https://gokiawest.aioptics.ca/used/ed3ff2245cee.html",
+      "name": "2025 Kia Sportage EX | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | KIA CONNECT | HOMELINK",
+      "vin": "KNDPVCDF1S7369363",
+      "url": "https://gokiawest.aioptics.ca/used/eec9143d53fe.html",
       "year": 2025,
       "make": "Kia",
       "model": "Sportage",
-      "condition": "used",
-      "price": 33798.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
       "name": "2025 Kia K4 GT-Line Turbo | NAVIGATION | SMART CRUISE CONTROL",
@@ -1968,17 +2120,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-5 GS | NO REPORTED ACCIDENTS | LEATHER | HEATED SEATS & STEERING | PUSH START | POWER TAILGATE | DRIVE",
-      "vin": "JM3KFBCL3S0682990",
-      "url": "https://gokiawest.aioptics.ca/used/b883a8892165.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 29499.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mazda CX-50 Hybrid GS-L HEV | CLEAN LOCAL BC VEHICLE | RED LEATHER | SUNROOF | WIRELESS CHARGE | PUSH START | HEATED SE",
       "vin": "7MMVAACW6SN103177",
       "url": "https://gokiawest.aioptics.ca/used/d6ef717c06fd.html",
@@ -1987,6 +2128,17 @@
       "model": "CX-50 Hybrid",
       "condition": "used",
       "price": 45499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz Sprinter Cargo Van High Roof 4-Cyl Diesel | CLEAN CARFAX | PADDLE SHIFTERS | HEATED SEAT | PUSH START | CRUISE CONTROL | AC",
+      "vin": "W1Y4KCHY7SP799210",
+      "url": "https://gokiawest.aioptics.ca/used/3955b193fca9.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "condition": "used",
+      "price": 50999.0,
       "price_currency": "CAD"
     },
     {
@@ -2012,6 +2164,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Toyota Sienna XLE HEV | LOCAL BC VEHICLE | SUNROOF | POWER SLIDING DOORS | 8 PASSENGER | LEATHER | HEATED SEATS | PUSH START",
+      "vin": "5TDGRKEC8SS256406",
+      "url": "https://gokiawest.aioptics.ca/used/3f0c70a931ad.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 51028.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Hyundai Kona N Line Ultimate | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | HEATED / COOLED SEAT | SUNROOF | H",
       "vin": "KM8HECA33TU471938",
       "url": "https://gokiawest.aioptics.ca/used/69330903360c.html",
@@ -2032,17 +2195,6 @@
       "condition": "used"
     },
     {
-      "name": "2026 Kia EV9 Land w/Plus Package | NO REPORTED ACCIDENTS | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERI",
-      "vin": "KNDADFS58T6076670",
-      "url": "https://gokiawest.aioptics.ca/used/fa124dccad1d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "EV9 Land w/Plus Package",
-      "condition": "used",
-      "price": 68775.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Seltos LX | CLEAN LOCAL BC VEHICLE | FORWARD COLLISION AVOIDANCE | BLIND SPOT COLLISION AVOIDANCE | HEATED ",
       "vin": "KNDEPCAA9T7882100",
       "url": "https://gokiawest.aioptics.ca/used/4c0dc8c73494.html",
@@ -2054,14 +2206,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Plug-In Hybrid LX PHEV | CLEAN LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | KIA CONNECT | DRIVE MODE SELECT | ",
-      "vin": "KNDRKDJH8T5494113",
-      "url": "https://gokiawest.aioptics.ca/used/822f22c3f29a.html",
+      "name": "2026 Kia Sorento Hybrid SX HEV | CLEAN CARFAX | NAVIGATION | LEATHER | SUNROOF | HEATED / COOLED SEATS | DIGITAL KEY 2",
+      "vin": "KNDRHDJG7T5480211",
+      "url": "https://gokiawest.aioptics.ca/used/f9d026667162.html",
       "year": 2026,
       "make": "Kia",
-      "model": "Sorento Plug-In Hybrid",
+      "model": "Sorento Hybrid",
       "condition": "used",
-      "price": 45797.0,
+      "price": 50699.0,
       "price_currency": "CAD"
     },
     {
@@ -2076,25 +2228,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage Hybrid EX Premium HEV | LOCAL BC VEHICLE | CLEAN CARFAX | LEATHER | SUNROOF | ANDROID AUTO & APPLE CARPLAY ",
+      "name": "2026 Kia Sportage Hybrid EX Premium HEV | LOCAL BC VEHICLE | CLEAN CARFAX | LEATHER | SUNROOF | ANDROID AUTO & APPLE CARPLAY | SMART POWER TAILGAT",
       "vin": "KNDPVDDG6T7286642",
       "url": "https://gokiawest.aioptics.ca/used/46aac64cd9a3.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "used",
-      "price": 39499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage Hybrid EX HEV | NO REPORTED ACCIDENTS |  LEATHER | SUNROOF | ANDROID AUTO & APPLE CARPLAY | SMART POWER TAI",
-      "vin": "KNDPVDDG2T7304067",
-      "url": "https://gokiawest.aioptics.ca/used/460494fae01a.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "used",
-      "price": 38391.0,
+      "price": 38999.0,
       "price_currency": "CAD"
     },
     {
@@ -2115,6 +2256,17 @@
       "model": "Sportage",
       "condition": "used",
       "price": 31899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage EX | CLEAN LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HOMELINK | WIRELESS CHARGER",
+      "vin": "KNDPVCDF5T7468298",
+      "url": "https://gokiawest.aioptics.ca/used/f8ef1f7cc2d6.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 36998.0,
       "price_currency": "CAD"
     },
     {
@@ -3680,14 +3832,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue Rock Creek | CLEAN LOCAL BC VEHICLE | LEATHER | PWR DR SEAT | HEATED SEATS & STEERING | INTELLIGENT ",
-      "vin": "JN8BT3BB3TW383549",
-      "url": "https://gokiawest.aioptics.ca/used/87e8cd5fffd3.html",
+      "name": "2026 Tesla Model 3 Premium | EV | CLEAN LOCAL BC VEHICLE | NAVIGATION | LEATHER | SUNROOF | HEATED SEATS & STEERING | PWR DR SEAT | WIRELESS",
+      "vin": "LRW3E7EB8TC931847",
+      "url": "https://gokiawest.aioptics.ca/used/2e1f74621c1e.html",
       "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
+      "make": "Tesla",
+      "model": "Model 3",
       "condition": "used",
-      "price": 36699.0,
+      "price": 58799.0,
       "price_currency": "CAD"
     },
     {
