@@ -1,7 +1,7 @@
 {
   "dealership": "Go Kia West",
-  "generated_at": "2026-11-18T16:11:16",
-  "vehicle_count": 691,
+  "generated_at": "2026-12-09T18:52:09",
+  "vehicle_count": 643,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1880,17 +1880,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia K4 EX | HEATED SEATS | ALLOY WHEELS | BLIND SPOT | AP",
-      "vin": "3KPFU4DEXSE247998",
-      "url": "https://gokiawest.aioptics.ca/new/f0e156cd8314.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27778.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Kia K4 GT-Line Turbo | NAVIGATION | SMART CRUISE CONTROL",
       "vin": "3KPFW4DC8SE254294",
       "url": "https://gokiawest.aioptics.ca/new/ae86241f73d9.html",
@@ -1899,6 +1888,17 @@
       "model": "K4",
       "condition": "new",
       "price": 32558.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia K4 EX | HEATED SEATS | ALLOY WHEELS | BLIND SPOT | APPLE CARPLAY & ANDROID AUTO |",
+      "vin": "3KPFU4DE0SE117485",
+      "url": "https://gokiawest.aioptics.ca/new/ee2086ac4370.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27778.0,
       "price_currency": "CAD"
     },
     {
@@ -2206,17 +2206,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia EV4 GT-Line Limited | NAVIGATION |SURROUND VIEW MONITO",
-      "vin": "KNAD54D35T6016241",
-      "url": "https://gokiawest.aioptics.ca/new/bf84d8138085.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "EV4",
-      "condition": "new",
-      "price": 55420.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia EV4 GT-Line Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY | AMBIENT MOOD LIGHTING | HEAT & V",
       "vin": "KNAD54D39T6013584",
       "url": "https://gokiawest.aioptics.ca/new/fe091b4360c4.html",
@@ -2239,25 +2228,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia EV9 Land w/Premium Package | NAVIGATION |  V2L | BLIND SPOT DETECTION | FORWARD COLLISION AVOIDANCE |  6",
-      "vin": "KNDADFS59T6087905",
-      "url": "https://gokiawest.aioptics.ca/new/7efb827ffad8.html",
+      "name": "2026 Kia EV4 GT-Line Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY | AMBIENT MOOD LIGHTING | HEAT & VENTILATED SEATS",
+      "vin": "KNAD54D39T6016212",
+      "url": "https://gokiawest.aioptics.ca/new/48759bc2f698.html",
       "year": 2026,
       "make": "Kia",
-      "model": "EV9 Land w/Premium Package",
+      "model": "EV4",
       "condition": "new",
-      "price": 76648.0,
+      "price": 55420.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia EV9 Land w/Premium Package | NAVIGATION |  V2L | BLIND SPOT DETECTION | FORWARD COLLISION AVOIDANCE |  6",
-      "vin": "KNDADFS53T6079072",
-      "url": "https://gokiawest.aioptics.ca/new/272f693ed9e7.html",
+      "name": "2026 Kia EV4 GT-Line Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY | AMBIENT MOOD LIGHTING | HEAT & VENTILATED SEATS",
+      "vin": "KNAD54D30T6019807",
+      "url": "https://gokiawest.aioptics.ca/new/df55ccd1bf83.html",
       "year": 2026,
       "make": "Kia",
-      "model": "EV9 Land w/Premium Package",
+      "model": "EV4",
       "condition": "new",
-      "price": 76648.0,
+      "price": 55420.0,
       "price_currency": "CAD"
     },
     {
@@ -2269,17 +2258,6 @@
       "model": "K4",
       "condition": "new",
       "price": 30476.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 Hatchback LX FWD | ANDROID AUTO & APPLE CARPLAY | HEATED SEA",
-      "vin": "3KPFT5DEXTE403371",
-      "url": "https://gokiawest.aioptics.ca/new/0950706d6dbb.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27676.0,
       "price_currency": "CAD"
     },
     {
@@ -2305,17 +2283,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 Hatchback GT-Line Turbo Limited | NAVIGATION | SUNROOF | LEA",
-      "vin": "3KPFU5DC3TE411405",
-      "url": "https://gokiawest.aioptics.ca/new/f5a42e62517c.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 37976.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia K4 Hatchback GT-Line Turbo | NAVIGATION | SUNROOF | LEATHER |PADDLE SHIFTERS | INTERIOR MOOD LIGHTING  | HEATED S",
       "vin": "3KPFU5DC7TE430684",
       "url": "https://gokiawest.aioptics.ca/new/b018ab15892d.html",
@@ -2338,17 +2305,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 Hatchback LX | ANDROID AUTO & APPLE CARPLAY |BLIND SPOT AVOIDANCE  | WIRELESS PHONE CHARGER | HEATED SEATS & S",
-      "vin": "3KPFT5DEXTE429582",
-      "url": "https://gokiawest.aioptics.ca/new/36b847d4544f.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 30476.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia K4 Hatchback EX Premium | NAVIGATION | SUNROOF | LEATHER | BLIND SPOT AVOIDANCE  | WIRELESS PHONE CHARGER | HEATE",
       "vin": "3KPFX5DE2TE429564",
       "url": "https://gokiawest.aioptics.ca/new/2f528dc53a8a.html",
@@ -2357,6 +2313,17 @@
       "model": "K4",
       "condition": "new",
       "price": 33876.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia K4 Hatchback GT-Line Turbo Limited | NAVIGATION | SUNROOF | LEATHER |DIGITAL KEY | PADDLE SHIFTERS | INTERIOR MOOD LIGHTING  | HEATED",
+      "vin": "3KPFU5DCXTE259705",
+      "url": "https://gokiawest.aioptics.ca/new/9ec0601699aa.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37976.0,
       "price_currency": "CAD"
     },
     {
@@ -2379,17 +2346,6 @@
       "model": "K4",
       "condition": "new",
       "price": 34976.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 EX | HEATED SEATS | ALLOY WHEELS | BLIND SPOT | AP",
-      "vin": "3KPFU4DE0TE265735",
-      "url": "https://gokiawest.aioptics.ca/new/e078318a0a2d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 29976.0,
       "price_currency": "CAD"
     },
     {
@@ -2459,7 +2415,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 EX | BLIND SPOT DETECTION | WIRELESS PHONE CHARGER",
+      "name": "2026 Kia K4 EX | BLIND SPOT DETECTION | WIRELESS PHONE CHARGER | HEATED STEERING WHEEL | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS",
       "vin": "3KPFU4DE9TE349309",
       "url": "https://gokiawest.aioptics.ca/new/2ad5ba2c1b3c.html",
       "year": 2026,
@@ -2470,7 +2426,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 EX Premium | NAVIGATION | HEATED & COOLED SEATS |",
+      "name": "2026 Kia K4 EX Premium | NAVIGATION | HEATED & COOLED SEATS | LEATHER | SUNROOF | BLIND SPOT DETECTION | WIRELESS PHONE CHARGER",
       "vin": "3KPFU4DE2TE351189",
       "url": "https://gokiawest.aioptics.ca/new/35c3da811568.html",
       "year": 2026,
@@ -2481,7 +2437,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 EX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
+      "name": "2026 Kia K4 EX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLISION AVOIDANCE | REARVIE CAMERA | PUSH START | HEATED SEATS",
       "vin": "3KPFU4DE1TE355542",
       "url": "https://gokiawest.aioptics.ca/new/0cf4e1103f42.html",
       "year": 2026,
@@ -2503,7 +2459,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 GT-Line Turbo Limited | NAVIGATION |SURROUND VIEW",
+      "name": "2026 Kia K4 GT-Line Turbo Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY |  HEATED SEATS & STEERING |  PADDLE SHIFTERS | L",
       "vin": "3KPFW4DCXTE370503",
       "url": "https://gokiawest.aioptics.ca/new/d812989927d9.html",
       "year": 2026,
@@ -2514,7 +2470,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 EX Premium | NAVIGATION | HEATED & COOLED SEATS |",
+      "name": "2026 Kia K4 EX Premium | NAVIGATION | HEATED & COOLED SEATS | LEATHER | SUNROOF | BLIND SPOT DETECTION | WIRELESS PHONE CHARGER",
       "vin": "3KPFU4DE1TE375919",
       "url": "https://gokiawest.aioptics.ca/new/5f825cf00de6.html",
       "year": 2026,
@@ -2525,7 +2481,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
+      "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLISION AVOIDANCE | REARVIE CAMERA | PUSH START | HEATED SEATS",
       "vin": "3KPFT4DEXTE375968",
       "url": "https://gokiawest.aioptics.ca/new/40a3c58ccf30.html",
       "year": 2026,
@@ -2536,7 +2492,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 GT-Line Turbo Limited | NAVIGATION |SURROUND VIEW",
+      "name": "2026 Kia K4 GT-Line Turbo Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY |  HEATED SEATS & STEERING |  PADDLE SHIFTERS | L",
       "vin": "3KPFW4DCXTE381341",
       "url": "https://gokiawest.aioptics.ca/new/e7f679be9210.html",
       "year": 2026,
@@ -2544,28 +2500,6 @@
       "model": "K4",
       "condition": "new",
       "price": 38083.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
-      "vin": "3KPFT4DE9TE406059",
-      "url": "https://gokiawest.aioptics.ca/new/c39566515e43.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27126.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 EX | BLIND SPOT DETECTION | WIRELESS PHONE CHARGER",
-      "vin": "3KPFU4DE3TE409164",
-      "url": "https://gokiawest.aioptics.ca/new/38521da838e8.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 29976.0,
       "price_currency": "CAD"
     },
     {
@@ -2583,17 +2517,6 @@
       "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
       "vin": "3KPFT4DE9TE406921",
       "url": "https://gokiawest.aioptics.ca/new/b043da735565.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27126.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
-      "vin": "3KPFT4DE8TE406912",
-      "url": "https://gokiawest.aioptics.ca/new/b8ec1fd68e77.html",
       "year": 2026,
       "make": "Kia",
       "model": "K4",
@@ -2621,17 +2544,6 @@
       "model": "K4",
       "condition": "new",
       "price": 29976.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
-      "vin": "3KPFT4DE8TE407834",
-      "url": "https://gokiawest.aioptics.ca/new/e7aad9afe011.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27126.0,
       "price_currency": "CAD"
     },
     {
@@ -2723,31 +2635,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L14T5146367",
-      "url": "https://gokiawest.aioptics.ca/new/5a7b18fe6559.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
+      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL | APPLE CARPLAY & ANDROID AUTO |",
       "vin": "KNDCR3L12T5145914",
       "url": "https://gokiawest.aioptics.ca/new/58c970b57b61.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L1XT5146664",
-      "url": "https://gokiawest.aioptics.ca/new/43780087f90d.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
@@ -2779,17 +2669,6 @@
     },
     {
       "name": "2026 Kia Niro EV Wind | NAV | APPLE CARPLAY & ANDROID AUTO | BACKUP",
-      "vin": "KNDCP3L14T5159299",
-      "url": "https://gokiawest.aioptics.ca/new/34400f5356eb.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 37095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind | NAV | APPLE CARPLAY & ANDROID AUTO | BACKUP",
       "vin": "KNDCP3L19T5161324",
       "url": "https://gokiawest.aioptics.ca/new/ea16c61e7019.html",
       "year": 2026,
@@ -2801,107 +2680,8 @@
     },
     {
       "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L18T5161406",
-      "url": "https://gokiawest.aioptics.ca/new/19820ab7cd95.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L10T5161397",
-      "url": "https://gokiawest.aioptics.ca/new/85638b0dff79.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L19T5160216",
-      "url": "https://gokiawest.aioptics.ca/new/78785e7384f6.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L10T5160184",
-      "url": "https://gokiawest.aioptics.ca/new/7543ffa041ef.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L12T5160347",
-      "url": "https://gokiawest.aioptics.ca/new/b1b47f3ab24b.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
       "vin": "KNDCR3L15T5160343",
       "url": "https://gokiawest.aioptics.ca/new/b095b922d34f.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L12T5161515",
-      "url": "https://gokiawest.aioptics.ca/new/2a3e5d0baedb.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L1XT5161505",
-      "url": "https://gokiawest.aioptics.ca/new/018853626546.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L17T5161493",
-      "url": "https://gokiawest.aioptics.ca/new/dde88d75c980.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L19T5160331",
-      "url": "https://gokiawest.aioptics.ca/new/9a32a1037750.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
@@ -2922,17 +2702,6 @@
     },
     {
       "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L1XT5160242",
-      "url": "https://gokiawest.aioptics.ca/new/e3750fd126c5.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
       "vin": "KNDCR3L14T5161497",
       "url": "https://gokiawest.aioptics.ca/new/b48b1b88e2d9.html",
       "year": 2026,
@@ -2943,174 +2712,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L16T5160206",
-      "url": "https://gokiawest.aioptics.ca/new/b59d5eda0468.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L15T5161492",
-      "url": "https://gokiawest.aioptics.ca/new/9d3b23d4a69d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L1XT5161519",
-      "url": "https://gokiawest.aioptics.ca/new/eb755f773949.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L11T5160307",
-      "url": "https://gokiawest.aioptics.ca/new/87ae35a43348.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind | NAV | APPLE CARPLAY & ANDROID AUTO | BACKUP",
-      "vin": "KNDCP3L18T5160858",
-      "url": "https://gokiawest.aioptics.ca/new/7c49a6fa9ce9.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 37095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L19T5161530",
-      "url": "https://gokiawest.aioptics.ca/new/2badb8fffec7.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L15T5161511",
-      "url": "https://gokiawest.aioptics.ca/new/822f1c7444f5.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L13T5160325",
-      "url": "https://gokiawest.aioptics.ca/new/437890acb088.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L18T5161535",
-      "url": "https://gokiawest.aioptics.ca/new/16a46c3bfc5a.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L14T5160205",
-      "url": "https://gokiawest.aioptics.ca/new/393d0c852d80.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L14T5161533",
-      "url": "https://gokiawest.aioptics.ca/new/d5c9672e22cf.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L15T5161542",
-      "url": "https://gokiawest.aioptics.ca/new/1093edd771c9.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L18T5160336",
-      "url": "https://gokiawest.aioptics.ca/new/30e69a34a8bd.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L1XT5160323",
-      "url": "https://gokiawest.aioptics.ca/new/582c2c143427.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | NAV | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "KNDCR3L13T5161538",
-      "url": "https://gokiawest.aioptics.ca/new/b65d9e82d8d8.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wave | EV | NAVIGATION | LEATHER | HEATED / COOLED SEATS | V2L | HUD",
-      "vin": "KNDCT3L1XT5162431",
-      "url": "https://gokiawest.aioptics.ca/new/738f58c1534e.html",
+      "name": "2026 Kia Niro EV Wave | NAVIGATION | LEATHER | HEATED / COOLED SEATS | V2L | HUD",
+      "vin": "KNDCT3L11T5162768",
+      "url": "https://gokiawest.aioptics.ca/new/9b8ba04e6477.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
@@ -3119,25 +2723,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro Hybrid SX HEV | NAVIGATIO | SUNROOF | LEATHER SEATING | H",
-      "vin": "KNDCT3LEXT5322116",
-      "url": "https://gokiawest.aioptics.ca/new/5575a2f8f2df.html",
+      "name": "2026 Kia Niro EV Wave | NAVIGATION | LEATHER | HEATED / COOLED SEATS | V2L | HUD",
+      "vin": "KNDCT3L16T5162832",
+      "url": "https://gokiawest.aioptics.ca/new/8f43aa9684fe.html",
       "year": 2026,
       "make": "Kia",
-      "model": "Niro Hybrid",
+      "model": "Niro EV",
       "condition": "new",
-      "price": 41198.0,
+      "price": 43595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro Hybrid SX HEV | NAVIGATIO | SUNROOF | LEATHER SEATING | H",
-      "vin": "KNDCT3LE6T5324896",
-      "url": "https://gokiawest.aioptics.ca/new/986c681d0a0e.html",
+      "name": "2026 Kia Niro EV Wind+ | NAVIGATION | WIRELESS CHARGE | HEATED SEATS & STEERING | POWER LIFTGATE | REAR PARKING SENSORS",
+      "vin": "KNDCR3L14T5149396",
+      "url": "https://gokiawest.aioptics.ca/new/9649fe48f95a.html",
       "year": 2026,
       "make": "Kia",
-      "model": "Niro Hybrid",
+      "model": "Niro EV",
       "condition": "new",
-      "price": 41198.0,
+      "price": 40095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Niro EV Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
+      "vin": "KNDCP3L19T5161744",
+      "url": "https://gokiawest.aioptics.ca/new/2c9442bbf7d2.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "new",
+      "price": 37095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Niro EV Wave | NAVIGATION | LEATHER | HEATED / COOLED SEATS | V2L | HUD",
+      "vin": "KNDCT3L15T5162563",
+      "url": "https://gokiawest.aioptics.ca/new/292e001080a8.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "new",
+      "price": 43595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Niro EV Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
+      "vin": "KNDCP3L10T5161745",
+      "url": "https://gokiawest.aioptics.ca/new/38014b4294ab.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "new",
+      "price": 37095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Niro EV Wave | NAVIGATION | LEATHER | HEATED / COOLED SEATS | V2L | HUD",
+      "vin": "KNDCT3L13T5162562",
+      "url": "https://gokiawest.aioptics.ca/new/5b36c0077a74.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "new",
+      "price": 43595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Niro EV Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
+      "vin": "KNDCP3L1XT5161736",
+      "url": "https://gokiawest.aioptics.ca/new/5ec1fad6a0e7.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "new",
+      "price": 37095.0,
       "price_currency": "CAD"
     },
     {
@@ -3155,17 +2814,6 @@
       "name": "2026 Kia Niro Hybrid SX HEV | NAVIGATIO | SUNROOF | LEATHER SEATING | H",
       "vin": "KNDCT3LE7T5329315",
       "url": "https://gokiawest.aioptics.ca/new/d3cced16b052.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "condition": "new",
-      "price": 41198.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro Hybrid SX HEV | NAVIGATIO | SUNROOF | LEATHER SEATING | H",
-      "vin": "KNDCT3LEXT5329650",
-      "url": "https://gokiawest.aioptics.ca/new/d91a891770f4.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro Hybrid",
@@ -3232,17 +2880,6 @@
       "name": "2026 Kia Seltos SX | NAVIGATION | LEATHER SEATING | HEATED AND COO",
       "vin": "KNDETCA73T7953596",
       "url": "https://gokiawest.aioptics.ca/new/3902a3b6a1b6.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 38578.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Seltos SX | NAVIGATION | LEATHER SEATING | HEATED AND COO",
-      "vin": "KNDETCA77T7938860",
-      "url": "https://gokiawest.aioptics.ca/new/5d54fbcc5cc3.html",
       "year": 2026,
       "make": "Kia",
       "model": "Seltos",
@@ -3340,28 +2977,6 @@
     },
     {
       "name": "2026 Kia Sorento Hybrid EX HEV | FORWARD COLLISION AVOIDANCE | BLIND SPOT",
-      "vin": "KNDRGDJGXT5531977",
-      "url": "https://gokiawest.aioptics.ca/new/c704cb829ec9.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
-      "condition": "new",
-      "price": 48398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sorento Hybrid EX HEV | FORWARD COLLISION AVOIDANCE | BLIND SPOT",
-      "vin": "KNDRGDJG9T5546597",
-      "url": "https://gokiawest.aioptics.ca/new/a72d6ffd4ce1.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
-      "condition": "new",
-      "price": 48398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sorento Hybrid EX HEV | FORWARD COLLISION AVOIDANCE | BLIND SPOT",
       "vin": "KNDRGDJG4T5545745",
       "url": "https://gokiawest.aioptics.ca/new/f3ecc82ef899.html",
       "year": 2026,
@@ -3427,28 +3042,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Hybrid EX HEV | FORWARD COLLISION AVOIDANCE | BLIND SPOT",
-      "vin": "KNDRGDJG4T5567910",
-      "url": "https://gokiawest.aioptics.ca/new/3fa0586f6f7d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
-      "condition": "new",
-      "price": 48398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sorento Plug-In Hybrid SX PHEV | NAVIGATION | SUNROOF | LEATHER SEATING |",
-      "vin": "KNDRMDJHXT5437499",
-      "url": "https://gokiawest.aioptics.ca/new/a9a893ae4199.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Plug-In Hybrid",
-      "condition": "new",
-      "price": 61998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sorento Plug-In Hybrid LX PHEV | ANDROID AUTO & APPLE CARPLAY | BLIND SPO",
       "vin": "KNDRKDJH8T5437295",
       "url": "https://gokiawest.aioptics.ca/new/01bbf36272ad.html",
@@ -3494,17 +3087,6 @@
     },
     {
       "name": "2026 Kia Sportage EX Premium | NAVIGATION | SMART POWER LIFTGATE | S",
-      "vin": "KNDPVCDF5T7475977",
-      "url": "https://gokiawest.aioptics.ca/new/b2eb2f4e7351.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX Premium | NAVIGATION | SMART POWER LIFTGATE | S",
       "vin": "KNDPVCDF6T7475938",
       "url": "https://gokiawest.aioptics.ca/new/cd3dbb04dbc5.html",
       "year": 2026,
@@ -3537,17 +3119,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
-      "vin": "KNDPVCDF4T7476716",
-      "url": "https://gokiawest.aioptics.ca/new/900009350f83.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41948.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX Premium | NAVIGATION | SMART POWER LIFTGATE | S",
       "vin": "KNDPVCDFXT7481371",
       "url": "https://gokiawest.aioptics.ca/new/cf951093c745.html",
@@ -3573,17 +3144,6 @@
       "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
       "vin": "KNDPVCDF3T7480742",
       "url": "https://gokiawest.aioptics.ca/new/a0d94759191d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
-      "vin": "KNDPVCDFXT7479961",
-      "url": "https://gokiawest.aioptics.ca/new/0e6bf945b3d8.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
@@ -3633,17 +3193,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 43948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage LX FWD | HEATED SEATS | BACKUP CAMERA | CRUISE CON",
-      "vin": "KNDPU3DF3T7485734",
-      "url": "https://gokiawest.aioptics.ca/new/e77f11548483.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 34098.0,
       "price_currency": "CAD"
     },
     {
@@ -3845,17 +3394,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-Line Limited | NAV | SUNROOF | LEATHER SEATING |",
-      "vin": "KNDPXCDF9T7503368",
-      "url": "https://gokiawest.aioptics.ca/new/a29faa6e7220.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 47598.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX Premium | NAVIGATION | SMART POWER LIFTGATE | S",
       "vin": "KNDPVCDF4T7498098",
       "url": "https://gokiawest.aioptics.ca/new/390499df1ce6.html",
@@ -3911,17 +3449,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
-      "vin": "KNDPVCDF6T7503883",
-      "url": "https://gokiawest.aioptics.ca/new/850058bf9081.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41948.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX Premium | NAVIGATION | SMART POWER LIFTGATE | S",
       "vin": "KNDPVCDF3T7512122",
       "url": "https://gokiawest.aioptics.ca/new/325faca2e030.html",
@@ -3930,17 +3457,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 43948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage LX FWD | HEATED SEATS | BACKUP CAMERA | CRUISE CON",
-      "vin": "KNDPU3DF4T7515338",
-      "url": "https://gokiawest.aioptics.ca/new/d50fb8de563f.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 34098.0,
       "price_currency": "CAD"
     },
     {
@@ -3974,17 +3490,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 43948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
-      "vin": "KNDPVCDF1T7518842",
-      "url": "https://gokiawest.aioptics.ca/new/c1e11932d949.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41948.0,
       "price_currency": "CAD"
     },
     {
@@ -4142,28 +3647,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-Line | ANDROID AUTO & APPLE CARPLAY | REVERSE CA",
-      "vin": "KNDPUCDF7T7535342",
-      "url": "https://gokiawest.aioptics.ca/new/85fa002e3502.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 39948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
-      "vin": "KNDPVCDF0T7542081",
-      "url": "https://gokiawest.aioptics.ca/new/5130eba66862.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41948.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX AWD | SUNROOF | LEATHER SEATING | BLIND SPOT DE",
       "vin": "KNDPVCDF7T7540330",
       "url": "https://gokiawest.aioptics.ca/new/be430f04a67b.html",
@@ -4208,6 +3691,32 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia  X-Line SX AWD",
+      "vin": "KNDEECD17V5059374",
+      "url": "https://gokiawest.aioptics.ca/new/b0738c1d730c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "X-Line SX AWD",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia",
+      "vin": "KNDECCD18V7092698",
+      "url": "https://gokiawest.aioptics.ca/new/11dac530a428.html",
+      "year": 2027,
+      "make": "Kia",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia  EX HEV | ANDROID AUTO & APPLE CARPLAY |SUNROOF | LEATHER | HEATED SEATS & STEERING | WIRELESS PHONE CHARGER",
+      "vin": "KNDECCD19V7093309",
+      "url": "https://gokiawest.aioptics.ca/new/e1cf1909ab25.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EX HEV",
+      "condition": "new"
+    },
+    {
       "name": "2027 Kia Carnival Hybrid SX+ HEV | NAVIGATION | 7 PASSENGER | DUAL SUNROOF",
       "vin": "KNDNE5KA4V6219672",
       "url": "https://gokiawest.aioptics.ca/new/d6f1bcba4252.html",
@@ -4216,28 +3725,6 @@
       "model": "Carnival Hybrid",
       "condition": "new",
       "price": 61016.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival Hybrid EX HEV | NAVIGATION | WIRELESS PHONE CHARGER | HEATED SEATS & STEERING | POWER TAILGATE | POWER SLID",
-      "vin": "KNDNC5KAXV6243979",
-      "url": "https://gokiawest.aioptics.ca/new/845c7c833a55.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival Hybrid",
-      "condition": "new",
-      "price": 53916.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival Hybrid SX HEV | NAVIGATION | DUAL SUNROOF | DIGITAL KEY | HUD | WIRELESS PHONE CHARGER | HEATED SEATS & STE",
-      "vin": "KNDNE5KA3V6243882",
-      "url": "https://gokiawest.aioptics.ca/new/a5244915ecf2.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival Hybrid",
-      "condition": "new",
-      "price": 59016.0,
       "price_currency": "CAD"
     },
     {
@@ -4274,14 +3761,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival Hybrid EX HEV | NAVIGATION | WIRELESS PHONE CHARGER | HEATED SEATS & STEERING | POWER TAILGATE | POWER SLID",
-      "vin": "KNDNC5KA7V6243972",
-      "url": "https://gokiawest.aioptics.ca/new/211c08156aac.html",
+      "name": "2027 Kia Carnival Hybrid SX HEV | NAVIGATION | DUAL SUNROOF | DIGITAL KEY | HUD | WIRELESS PHONE CHARGER | HEATED SEATS & STEERING | POWER TAILGAT",
+      "vin": "KNDNE5KA7V6245621",
+      "url": "https://gokiawest.aioptics.ca/new/68922c68eaf7.html",
       "year": 2027,
       "make": "Kia",
       "model": "Carnival Hybrid",
       "condition": "new",
-      "price": 53916.0,
+      "price": 59016.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival Hybrid SX HEV | NAVIGATION | DUAL SUNROOF | DIGITAL KEY | HUD | WIRELESS PHONE CHARGER | HEATED SEATS & STEERING | POWER TAILGAT",
+      "vin": "KNDNE5KA9V6243644",
+      "url": "https://gokiawest.aioptics.ca/new/b6f209e2993c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival Hybrid",
+      "condition": "new",
+      "price": 59016.0,
       "price_currency": "CAD"
     },
     {
@@ -4381,17 +3879,6 @@
       "model": "Carnival",
       "condition": "new",
       "price": 58523.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival SX | NAVIGATION |SUNROOF | DIGITAL KEY | VENTILKAT",
-      "vin": "KNDNE5K39V6672302",
-      "url": "https://gokiawest.aioptics.ca/new/41ca08a1ed24.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 56523.0,
       "price_currency": "CAD"
     },
     {
@@ -4505,58 +3992,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV3 GT-Line Limited | NAVIGATION |PREMIUM SOUND | BLIN",
-      "vin": "3KMDEDDC0VE003510",
-      "url": "https://gokiawest.aioptics.ca/new/31d651b4381b.html",
+      "name": "2027 Kia Carnival LX+ | NAVIGATION | SMART POWER TAILGAT | POWER SLIDING DOORS | HEATED SEATS | BLIND SPOT COLLISION AVOIDANCE | HEATED STE",
+      "vin": "KNDNB5K34V6680624",
+      "url": "https://gokiawest.aioptics.ca/new/0f19cd035ff7.html",
       "year": 2027,
       "make": "Kia",
-      "model": "EV3",
+      "model": "Carnival",
       "condition": "new",
-      "price": 54816.0,
+      "price": 48623.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Kia EV3 GT-Line AWD",
       "vin": "3KMDEDDC9VE006938",
       "url": "https://gokiawest.aioptics.ca/new/412ec9b93b1e.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3",
-      "condition": "new",
-      "price": 50816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV3 Wind AWD",
-      "vin": "3KMDBDDC2VE006420",
-      "url": "https://gokiawest.aioptics.ca/new/0ff4965e93b6.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV3 Wind AWD",
-      "vin": "3KMDBDDC6VE005724",
-      "url": "https://gokiawest.aioptics.ca/new/4e9822faec85.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV3 Land AWD",
-      "vin": "3KMDCDDC8VE006418",
-      "url": "https://gokiawest.aioptics.ca/new/d9a682d1f2fa.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3 Land AWD",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV3 GT-Line | NAVIGATION | V2L | HEATED / COOLED SEATS | SUNROOF | LEATHER | POWER LIFTGATE | HEAT PUMP ",
-      "vin": "3KMDEDDC4VE007611",
-      "url": "https://gokiawest.aioptics.ca/new/7ffc82607a3e.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV3",
@@ -4587,20 +4036,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV3 Wind | NAVIGATION | WIRELESS CHARGER | HEAT PUMP | REARVIEW CAMERA |FORWARD COLLISION AVOIDANCE |",
-      "vin": "3KMDBDDC4VE008198",
-      "url": "https://gokiawest.aioptics.ca/new/5ad05a6c0bc1.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3",
-      "condition": "new",
-      "price": 45816.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia EV3 Land | NAVIGATION | SUNROOF | LEATHER | POWER LIFTGATE | WIRELESS CHARGER | HEAT PUMP |",
-      "vin": "3KMDCDDC4VE007243",
-      "url": "https://gokiawest.aioptics.ca/new/7c55e394a279.html",
+      "vin": "3KMDCDDC1VE008995",
+      "url": "https://gokiawest.aioptics.ca/new/487d5c78eb24.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV3 Land",
@@ -4609,26 +4047,31 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV4 Wind Premium | NAVIGATION | SUNROOF | LEATHER | HE",
-      "vin": "KNAD34D37V6023488",
-      "url": "https://gokiawest.aioptics.ca/new/708a7e23b0e5.html",
+      "name": "2027 Kia EV3 Land",
+      "vin": "3KMDCDDC3VE008982",
+      "url": "https://gokiawest.aioptics.ca/new/08a628561b42.html",
       "year": 2027,
       "make": "Kia",
-      "model": "EV4",
-      "condition": "new",
-      "price": 48416.0,
-      "price_currency": "CAD"
+      "model": "EV3 Land",
+      "condition": "new"
     },
     {
-      "name": "2027 Kia EV4 Wind Premium | NAVIGATION |LEATHER | SUNROOF | WIR",
-      "vin": "KNAD34D37V6024771",
-      "url": "https://gokiawest.aioptics.ca/new/8b0f845728db.html",
+      "name": "2027 Kia EV3 Wind",
+      "vin": "3KMDBDDC3VE005762",
+      "url": "https://gokiawest.aioptics.ca/new/fee26f9d0caa.html",
       "year": 2027,
       "make": "Kia",
-      "model": "EV4",
-      "condition": "new",
-      "price": 48416.0,
-      "price_currency": "CAD"
+      "model": "EV3",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV3 GT-Line | NAVIGATION | V2L | HEATED / COOLED SEATS | SUNROOF | LEATHER | POWER LIFTGATE | HEAT PUMP |",
+      "vin": "3KMDE4DA2VE009503",
+      "url": "https://gokiawest.aioptics.ca/new/452adebe7307.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV3",
+      "condition": "new"
     },
     {
       "name": "2027 Kia EV4 Wind Premium FWD",
@@ -4647,6 +4090,17 @@
       "make": "Kia",
       "model": "EV4",
       "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV4 Wind Premium | NAVIGATION | SUNROOF | LEATHER | HEATED STEERING | HEAT PUMP | PWR DR SEAT |",
+      "vin": "KNAD34D32V6026234",
+      "url": "https://gokiawest.aioptics.ca/new/8bcdd2d07e39.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV4",
+      "condition": "new",
+      "price": 48416.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia EV5 GT-Line Limited | NAVIGATION |BLIND VIEW MONITOR |",
@@ -4672,17 +4126,6 @@
     },
     {
       "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH4DDE5V7067177",
-      "url": "https://gokiawest.aioptics.ca/new/be4e15bca4f4.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 54816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
       "vin": "KNDH4DDEXV7068387",
       "url": "https://gokiawest.aioptics.ca/new/fe85eaaa8dc3.html",
       "year": 2027,
@@ -4693,86 +4136,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
-      "vin": "KNDH34DA6V7069018",
-      "url": "https://gokiawest.aioptics.ca/new/82a3408174b1.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 49816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH44DA0V7069674",
-      "url": "https://gokiawest.aioptics.ca/new/942ed57d26b8.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 52316.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH4DDE9V7069594",
-      "url": "https://gokiawest.aioptics.ca/new/ca5bcc697d29.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 54816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH44DA3V7069345",
-      "url": "https://gokiawest.aioptics.ca/new/b8bb55abaf8c.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 52316.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
       "vin": "KNDH4DDE7V7068878",
       "url": "https://gokiawest.aioptics.ca/new/a76326f330ea.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 54816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH4DDE1V7068715",
-      "url": "https://gokiawest.aioptics.ca/new/0afd62e98f1c.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 54816.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH44DA8V7069552",
-      "url": "https://gokiawest.aioptics.ca/new/277840023b29.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 52316.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH4DDE4V7066778",
-      "url": "https://gokiawest.aioptics.ca/new/09b81de2a213.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV5 Land",
@@ -4814,31 +4180,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 GT-Line Limited | NAVIGATION |BLIND VIEW MONITOR | HUD | DIGITAL KEY |  LEATHER | HEATED / COOLED SE",
-      "vin": "KNDH54DA6V7035350",
-      "url": "https://gokiawest.aioptics.ca/new/db8910253d48.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 61316.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
       "vin": "KNDH44DA9V7072380",
       "url": "https://gokiawest.aioptics.ca/new/0a8536285516.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5 Land",
-      "condition": "new",
-      "price": 52316.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLIS",
-      "vin": "KNDH44DA9V7072623",
-      "url": "https://gokiawest.aioptics.ca/new/32098e45b135.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV5 Land",
@@ -4858,9 +4202,42 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 GT-Line | NAVIGATION | LEATHER | HEATED / COOLED SEAT | WIRELESS CHARGER | SUNROOF | POWER TAILGATE ",
-      "vin": "KNDH54DA3V7053983",
-      "url": "https://gokiawest.aioptics.ca/new/35300d754e89.html",
+      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLISION AVOIDANCE",
+      "vin": "KNDH4DDE6V7072937",
+      "url": "https://gokiawest.aioptics.ca/new/a420437edd5d.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV5 Land",
+      "condition": "new",
+      "price": 54816.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV5 Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
+      "vin": "KNDH3DDE0V7072192",
+      "url": "https://gokiawest.aioptics.ca/new/c9829bb7fd84.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV5",
+      "condition": "new",
+      "price": 52316.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV5 Land | NAVIGATION | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT | V2L | HEAT PUMP | FORWARD COLLISION AVOIDANCE",
+      "vin": "KNDH44DA8V7073164",
+      "url": "https://gokiawest.aioptics.ca/new/7d06d6a81a2f.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV5 Land",
+      "condition": "new",
+      "price": 52316.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV5 GT-Line | NAVIGATION | LEATHER | HEATED / COOLED SEAT | WIRELESS CHARGER | SUNROOF | POWER TAILGATE | MEMORY DRIVER SEAT",
+      "vin": "KNDH54DA2V7073156",
+      "url": "https://gokiawest.aioptics.ca/new/fa1d52a123dd.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV5",
@@ -4869,12 +4246,21 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 Land",
-      "vin": "KNDH44DA7V7066769",
-      "url": "https://gokiawest.aioptics.ca/new/c05ba6617c97.html",
+      "name": "2027 Kia EV5 Wind | NAVIGATION | HEAT PUMP | FORWARD COLLISION AVOIDANCE | PUSH START | FAST CHARGE ...",
+      "vin": "KNDH34DA6V7068001",
+      "url": "https://gokiawest.aioptics.ca/new/186f7c1b75b4.html",
       "year": 2027,
       "make": "Kia",
-      "model": "EV5 Land",
+      "model": "EV5",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV5 GT-Line Limited | NAVIGATION |BLIND VIEW MONITOR | HUD | DIGITAL KEY |  LEATHER | HEATED / COOLED SEAT | WIRELESS CHARGER",
+      "vin": "KNDH5DDE4V7074540",
+      "url": "https://gokiawest.aioptics.ca/new/9717ad51db21.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV5",
       "condition": "new"
     },
     {
@@ -4942,56 +4328,11 @@
     },
     {
       "name": "2027 Kia EV9 Land | NAVIGATION | TERRAIN MODES | HEAT PUMP | HEATED STEERING | POWER LIFTGATE | LEATHER | BLIND S",
-      "vin": "KNDAFFS59V6088890",
-      "url": "https://gokiawest.aioptics.ca/new/743e2b581e0b.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land w/Plus Nightsky Pkg | NAVIGATION |DUAL SUNROOF | STEERING WHEEL ILLUMINATION | TERRAIN MODES |",
-      "vin": "KNDADFS59V6089236",
-      "url": "https://gokiawest.aioptics.ca/new/c2e2edb04a75.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land w/Plus Nightsky Pkg",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land w/Premium 7P Pkg | NAVIGATION | 7 PASSENGER SEATING | V2L | AMBIENT MOOD LIGHTING | DUAL SUNROO",
-      "vin": "KNDADFS53V6088907",
-      "url": "https://gokiawest.aioptics.ca/new/9cbc4aa5baac.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land w/Premium 7P Pkg",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg | NAVIGATION |HUD | REMOTE SMART PARK ASSIST | V2L | AMBIENT MOOD LIGHTING | D",
-      "vin": "KNDAEFS59V6088830",
-      "url": "https://gokiawest.aioptics.ca/new/ade45e1ebeb5.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land w/GT-Line 6P Pkg",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land | NAVIGATION | TERRAIN MODES | HEAT PUMP | HEATED STEERING | POWER LIFTGATE | LEATHER | BLIND S",
       "vin": "KNDAFFS51V6090021",
       "url": "https://gokiawest.aioptics.ca/new/f12b2581e084.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV9 Land",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg | NAVIGATION |HUD | REMOTE SMART PARK ASSIST | V2L | AMBIENT MOOD LIGHTING | D",
-      "vin": "KNDAEFS52V6089558",
-      "url": "https://gokiawest.aioptics.ca/new/5e862200e41b.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land w/GT-Line 6P Pkg",
       "condition": "new"
     },
     {
@@ -5022,24 +4363,6 @@
       "condition": "new"
     },
     {
-      "name": "2027 Kia EV9 Wind",
-      "vin": "KNDAB5S12V6089818",
-      "url": "https://gokiawest.aioptics.ca/new/400874fd5c99.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia EV9 Land w/Plus Nightsky Pkg | NAVIGATION |DUAL SUNROOF | STEERING WHEEL ILLUMINATION | TERRAIN MODES |",
-      "vin": "KNDADFS50V6089593",
-      "url": "https://gokiawest.aioptics.ca/new/09dcb046d4ac.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land w/Plus Nightsky Pkg",
-      "condition": "new"
-    },
-    {
       "name": "2027 Kia EV9 Land",
       "vin": "KNDAFFS54V6089770",
       "url": "https://gokiawest.aioptics.ca/new/13233c34fa23.html",
@@ -5056,6 +4379,106 @@
       "make": "Kia",
       "model": "EV9 Land w/GT-Line 7P Pkg",
       "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/Plus Nightsky Pkg | NAVIGATION | DUAL SUNROOF | DIGITAL LIGHTING GRILLE | TERRAIN MODES | HEAT PUMP | FAST CHARGE",
+      "vin": "KNDADFS5XV6089634",
+      "url": "https://gokiawest.aioptics.ca/new/172a59a3b3b4.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/Plus Nightsky Pkg",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/GT-Line 7P Pkg | NAVIGATION | 7 PASSENGER | HUD | REMOTE SMART PARK ASSIST 2 | V2L |AMBIENT MOOD LIGHTING | DUAL S",
+      "vin": "KNDAEFS53V6089472",
+      "url": "https://gokiawest.aioptics.ca/new/6b1ab569a1e6.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/GT-Line 7P Pkg",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/GT-Line 7P Pkg | NAVIGATION | 7 PASSENGER | HUD | REMOTE SMART PARK ASSIST 2 | V2L |AMBIENT MOOD LIGHTING | DUAL S",
+      "vin": "KNDAEFS50V6089476",
+      "url": "https://gokiawest.aioptics.ca/new/1a1c3ad33479.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/GT-Line 7P Pkg",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV9 Land | NAVIGATION | TERRAIN MODES | HEAT PUMP | HEATED STEERING | BATTERY HEATING SYSTEM | FAST CHARGE",
+      "vin": "KNDAFFS54V6089767",
+      "url": "https://gokiawest.aioptics.ca/new/45500d880a4c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/Premium 6P Pkg | NAVIGATION | 6 PASSENGER | CAPTAINS CHAIRS | V2L |AMBIENT MOOD LIGHTING | DUAL SUNROOF | DIGITAL",
+      "vin": "KNDADFS51V6088887",
+      "url": "https://gokiawest.aioptics.ca/new/e1e49993a33a.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/Premium 6P Pkg",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX+ | ANDROID AUTO & APPLE CARPLAY |SUNROOF | LEATHER | HEATED STEERING | WIRELESS CHARGER | PUSH START |",
+      "vin": "3KPFX5DE1VE442907",
+      "url": "https://gokiawest.aioptics.ca/new/27a1b91dbd4c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31373.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX | ANDROID AUTO & APPLE CARPLAY | PUSH START | HEATED SEATS | KIA CONNECT | SMART CRUISE CONTROL",
+      "vin": "3KPFT5DE7VE452837",
+      "url": "https://gokiawest.aioptics.ca/new/4c35982f7604.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX | ANDROID AUTO & APPLE CARPLAY |HEATED STEERING | WIRELESS CHARGER | PUSH START | HEATED SEATS | KIA CONNECT",
+      "vin": "3KPFX5DE2VE454211",
+      "url": "https://gokiawest.aioptics.ca/new/48412971bf0b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 29873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX | ANDROID AUTO & APPLE CARPLAY | PUSH START | HEATED SEATS | KIA CONNECT | SMART CRUISE CONTROL",
+      "vin": "3KPFT5DE2VE443172",
+      "url": "https://gokiawest.aioptics.ca/new/4eddf5e64943.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX+ | ANDROID AUTO & APPLE CARPLAY |SUNROOF | LEATHER | HEATED STEERING | WIRELESS CHARGER | PUSH START |",
+      "vin": "3KPFX5DE9VE459454",
+      "url": "https://gokiawest.aioptics.ca/new/e2cdb5a4b43c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31373.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | FORWARD COLLIS",
@@ -5139,15 +4562,6 @@
       "condition": "new"
     },
     {
-      "name": "2027 Kia K4 EX+ | ANDROID AUTO & APPLE CARPLAY | SUNROOF | LEATHER | BLIND SPOT AVOIDANCE  | WIRELESS PHONE CHAR",
-      "vin": "3KPFX5DE1VE442907",
-      "url": "https://gokiawest.aioptics.ca/new/1d17eac32afa.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new"
-    },
-    {
       "name": "2027 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | PUSH START | HEATED SEATS | KIA CONNECT | SMART CRUISE CONTROL",
       "vin": "3KPFT4DE1VE446204",
       "url": "https://gokiawest.aioptics.ca/new/9f0a6d1478d7.html",
@@ -5182,28 +4596,6 @@
     },
     {
       "name": "2027 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | PUSH START | HEATED SEATS | KIA CONNECT | SMART CRUISE CONTROL",
-      "vin": "3KPFT5DE7VE452837",
-      "url": "https://gokiawest.aioptics.ca/new/90c2ac362f03.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27073.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia K4 EX | ANDROID AUTO & APPLE CARPLAY |HEATED STEERING | WIRELESS CHARGER | PUSH START | HEATED SEATS | ",
-      "vin": "3KPFX5DE2VE454211",
-      "url": "https://gokiawest.aioptics.ca/new/c1e247c8a813.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 29873.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia K4 LX | ANDROID AUTO & APPLE CARPLAY | PUSH START | HEATED SEATS | KIA CONNECT | SMART CRUISE CONTROL",
       "vin": "3KPFT4DE7VE455912",
       "url": "https://gokiawest.aioptics.ca/new/74a3386e2222.html",
       "year": 2027,
@@ -5214,24 +4606,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX",
-      "vin": "3KPFT5DE2VE443172",
-      "url": "https://gokiawest.aioptics.ca/new/933455b8d8c8.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia K4 LX",
-      "vin": "3KPFT4DE4VE438971",
-      "url": "https://gokiawest.aioptics.ca/new/d19b0dacf76e.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new"
-    },
-    {
       "name": "2027 Kia K4 GT-Line Turbo | NAVIGATION | VENTILATED SEATS | PADDLE SHIFTERS | SUNROOF | LEATHER | HEATED STEERIN",
       "vin": "3KPFW4DC4VE437809",
       "url": "https://gokiawest.aioptics.ca/new/97b915294ba5.html",
@@ -5240,6 +4614,28 @@
       "model": "K4",
       "condition": "new",
       "price": 34373.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+ | ANDROID AUTO & APPLE CARPLAY |SUNROOF | LEATHER | HEATED STEERING | WIRELESS CHARGER | PUSH START |",
+      "vin": "3KPFU4DE9VE435514",
+      "url": "https://gokiawest.aioptics.ca/new/8e1602fb9f2d.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 30873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+ | ANDROID AUTO & APPLE CARPLAY |SUNROOF | LEATHER | HEATED STEERING | WIRELESS CHARGER | PUSH START |",
+      "vin": "3KPFU4DE0VE456235",
+      "url": "https://gokiawest.aioptics.ca/new/85186de11eaa.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 30873.0,
       "price_currency": "CAD"
     },
     {
@@ -5316,24 +4712,6 @@
     },
     {
       "name": "2027 Kia PV5 Cargo Basic",
-      "vin": "KNCWC4U11V5066714",
-      "url": "https://gokiawest.aioptics.ca/new/c74eba378257.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "PV5 Cargo Basic",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia PV5 Cargo Basic",
-      "vin": "KNCWC4U11V5066521",
-      "url": "https://gokiawest.aioptics.ca/new/1300313697a7.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "PV5 Cargo Basic",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia PV5 Cargo Basic",
       "vin": "KNCWC4U13V5066486",
       "url": "https://gokiawest.aioptics.ca/new/2940f4e73964.html",
       "year": 2027,
@@ -5360,6 +4738,42 @@
       "condition": "new"
     },
     {
+      "name": "2027 Kia PV5 Cargo Basic | NAVIGATION | BATTERY HEATING | FAST CHARGE | BLIND SPOT COLLISION AVOIDANCE |",
+      "vin": "KNCWC4U13V5066522",
+      "url": "https://gokiawest.aioptics.ca/new/9761e83a57d1.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo Basic",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo Basic | NAVIGATION | BATTERY HEATING | FAST CHARGE | BLIND SPOT COLLISION AVOIDANCE |",
+      "vin": "KNCWC4U19V5066475",
+      "url": "https://gokiawest.aioptics.ca/new/cb8be132b1ce.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo Basic",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo Plus | NAVIGATION | V2L | SURROUND VIEW MONITOR | PARKING DISTANCE WARNING | BATTERY HEATING | FAST CHARGE |",
+      "vin": "KNCWD4U18V5070496",
+      "url": "https://gokiawest.aioptics.ca/new/f61354331877.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo Plus",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo Plus | NAVIGATION | V2L | SURROUND VIEW MONITOR | PARKING DISTANCE WARNING | BATTERY HEATING | FAST CHARGE |",
+      "vin": "KNCWD4U17V5070263",
+      "url": "https://gokiawest.aioptics.ca/new/3086ab38a667.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo Plus",
+      "condition": "new"
+    },
+    {
       "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
       "vin": "KNDEB3D30V7030880",
       "url": "https://gokiawest.aioptics.ca/new/b9cb735e25d0.html",
@@ -5383,28 +4797,6 @@
     },
     {
       "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
-      "vin": "KNDEB3D31V7013103",
-      "url": "https://gokiawest.aioptics.ca/new/5a0c730bb86f.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 30773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX AWD | ANDROID AUTO & APPLE CARPLAY | AWD | SMAR",
-      "vin": "KNDEBCD37V7024803",
-      "url": "https://gokiawest.aioptics.ca/new/1cd6bbce10af.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 32773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
       "vin": "KNDEB3D38V7026625",
       "url": "https://gokiawest.aioptics.ca/new/a89fd59f8376.html",
       "year": 2027,
@@ -5418,17 +4810,6 @@
       "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
       "vin": "KNDEB3D35V7026288",
       "url": "https://gokiawest.aioptics.ca/new/3ad545ff0e09.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 30773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
-      "vin": "KNDEB3D37V7025286",
-      "url": "https://gokiawest.aioptics.ca/new/5fadfaac8a91.html",
       "year": 2027,
       "make": "Kia",
       "model": "Seltos",
@@ -5470,17 +4851,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX AWD |ANDROID AUTO & APPLE CARPLAY | SUNROOF | L",
-      "vin": "KNDECCD34V7031494",
-      "url": "https://gokiawest.aioptics.ca/new/f29a75454b27.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos EX AWD | ANDROID AUTO & APPLE CARPLAY | SUNROOF |",
       "vin": "KNDECCD30V7025529",
       "url": "https://gokiawest.aioptics.ca/new/a8ae805d0605.html",
@@ -5489,17 +4859,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 35773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
-      "vin": "KNDEB3D37V7030360",
-      "url": "https://gokiawest.aioptics.ca/new/a81d77350e40.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 30773.0,
       "price_currency": "CAD"
     },
     {
@@ -5635,17 +4994,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX | ANDROID AUTO & APPLE CARPLAY | SUNROOF | LEAT",
-      "vin": "KNDECCD37V5023451",
-      "url": "https://gokiawest.aioptics.ca/new/71983e757679.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos LX FWD | ANDROID AUTO & APPLE CARPLAY | SMART KEY",
       "vin": "KNDEB3D34V5029825",
       "url": "https://gokiawest.aioptics.ca/new/cf0d54ba7073.html",
@@ -5654,17 +5002,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 30773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX Premium | NAVIGATION | HIGHWAY DRIVE ASSIST| SU",
-      "vin": "KNDECCD36V5023957",
-      "url": "https://gokiawest.aioptics.ca/new/b1819f639480.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 39073.0,
       "price_currency": "CAD"
     },
     {
@@ -5731,17 +5068,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 30773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX AWD | ANDROID AUTO & APPLE CARPLAY | SUNROOF |",
-      "vin": "KNDECCD36V5017821",
-      "url": "https://gokiawest.aioptics.ca/new/b6cbbe866ddd.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
       "price_currency": "CAD"
     },
     {
@@ -5888,17 +5214,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX | ANDROID AUTO & APPLE CARPLAY | SUNROOF | LEAT",
-      "vin": "KNDECCD31V7059043",
-      "url": "https://gokiawest.aioptics.ca/new/52f85989f123.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos LX AWD | ANDROID AUTO & APPLE CARPLAY | AWD | SMAR",
       "vin": "KNDEBCD30V5037405",
       "url": "https://gokiawest.aioptics.ca/new/24e16590fcf0.html",
@@ -5940,28 +5255,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 32773.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX Premium | NAVIGATION | HIGHWAY DRIVE ASSIST| SU",
-      "vin": "KNDECCD3XV5036825",
-      "url": "https://gokiawest.aioptics.ca/new/5e6439c2fde8.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 39073.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX | ANDROID AUTO & APPLE CARPLAY | SUNROOF | LEAT",
-      "vin": "KNDECCD38V7070413",
-      "url": "https://gokiawest.aioptics.ca/new/512ee428e03f.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
       "price_currency": "CAD"
     },
     {
@@ -6163,17 +5456,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos LX AWD",
-      "vin": "KNDEBCD31V5051572",
-      "url": "https://gokiawest.aioptics.ca/new/040b0d5115b1.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 32773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
       "vin": "KNDEBCD36V5056198",
       "url": "https://gokiawest.aioptics.ca/new/675dd1bfe217.html",
@@ -6207,17 +5489,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX | ANDROID AUTO & APPLE CARPLAY | SUNROOF | LEATHER | HEATED STEERING | WIRELESS CHARGE | HEATED S",
-      "vin": "KNDECCD33V5057676",
-      "url": "https://gokiawest.aioptics.ca/new/df7e4d500095.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
       "vin": "KNDEBCD39V7088096",
       "url": "https://gokiawest.aioptics.ca/new/dadf1dda6eec.html",
@@ -6240,20 +5511,53 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos X-Line Limited | NAVIGATION |SURROUND VIEW MONITOR | DIGITAL KEY | SUNROOF |  LEATHER | HEATED /COOL",
-      "vin": "KNDEECD74V5054881",
-      "url": "https://gokiawest.aioptics.ca/new/8bb97105da7e.html",
+      "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
+      "vin": "KNDEBCD32V7086898",
+      "url": "https://gokiawest.aioptics.ca/new/53d5bcd90d49.html",
       "year": 2027,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
-      "price": 43573.0,
+      "price": 32773.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
-      "vin": "KNDEBCD32V7086898",
-      "url": "https://gokiawest.aioptics.ca/new/53d5bcd90d49.html",
+      "vin": "KNDEBCD31V7097181",
+      "url": "https://gokiawest.aioptics.ca/new/ee84eb31b21a.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 32773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
+      "vin": "KNDEBCD30V7098760",
+      "url": "https://gokiawest.aioptics.ca/new/49ee12e9873b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 32773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Seltos EX Premium | NAVIGATION | HIGHWAY DRIVE ASSIST| SUNROOF | LEATHER | HEATED /COOLED SEAT | AMBIENT LIGHTING",
+      "vin": "KNDECCD3XV7101533",
+      "url": "https://gokiawest.aioptics.ca/new/3958679ed215.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 39073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Seltos LX | ANDROID AUTO & APPLE CARPLAY | AWD | SMART KEY | PUSH START | HEATED SEAT | LED HEADLIGHTS",
+      "vin": "KNDEBCD37V5073401",
+      "url": "https://gokiawest.aioptics.ca/new/7c82a1f86f27.html",
       "year": 2027,
       "make": "Kia",
       "model": "Seltos",
@@ -6278,6 +5582,28 @@
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "new"
+    },
+    {
+      "name": "2027 Kia Sorento Hybrid LX HEV |",
+      "vin": "KNDRFDJG6V5585671",
+      "url": "https://gokiawest.aioptics.ca/new/3574550a64ae.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "condition": "new",
+      "price": 46073.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sorento Hybrid EX HEV | ANDROID AUTO & APPLE CARPLAY | LEATHER  | WIRELESS CHARGER | PUSH START | HEATED SEATS | KIA CONNECT",
+      "vin": "KNDRGDJG9V5585306",
+      "url": "https://gokiawest.aioptics.ca/new/be38bf45d265.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "condition": "new",
+      "price": 48773.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia Sorento Plug-In Hybrid SX",
@@ -6573,17 +5899,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW",
-      "vin": "KNDPXDDG3V7439314",
-      "url": "https://gokiawest.aioptics.ca/new/536ae8044338.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid EX HEV | NAVIGATION | LEATHER | KIA CONNECT | OTA",
       "vin": "KNDPVDDG1V7444582",
       "url": "https://gokiawest.aioptics.ca/new/0ff7e04e71ec.html",
@@ -6636,39 +5951,6 @@
       "model": "Sportage Hybrid",
       "condition": "new",
       "price": 43973.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LE",
-      "vin": "KNDPXDDG4V7462942",
-      "url": "https://gokiawest.aioptics.ca/new/19dd65ed9dee.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LE",
-      "vin": "KNDPXDDG5V7462948",
-      "url": "https://gokiawest.aioptics.ca/new/4722041ba543.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LE",
-      "vin": "KNDPXDDG8V7462880",
-      "url": "https://gokiawest.aioptics.ca/new/19cd52ea7631.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
       "price_currency": "CAD"
     },
     {
@@ -6757,17 +6039,6 @@
       "model": "Sportage Hybrid",
       "condition": "new",
       "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid EX HEV | NAVIGATION | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVOIDANCE ASSIST |",
-      "vin": "KNDPVDDGXV7463664",
-      "url": "https://gokiawest.aioptics.ca/new/24c70da89da4.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 43973.0,
       "price_currency": "CAD"
     },
     {
@@ -6881,28 +6152,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | ",
-      "vin": "KNDPVDDG4V7465751",
-      "url": "https://gokiawest.aioptics.ca/new/b682670e76c1.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 46973.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LE",
-      "vin": "KNDPXDDG9V7467098",
-      "url": "https://gokiawest.aioptics.ca/new/4f853cc36d1f.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LE",
       "vin": "KNDPXDDG9V7466355",
       "url": "https://gokiawest.aioptics.ca/new/2b7c9ac411cd.html",
@@ -6947,67 +6196,70 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW",
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
       "vin": "KNDPXDDG3V7464374",
       "url": "https://gokiawest.aioptics.ca/new/71cb93d7bf5b.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW",
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
       "vin": "KNDPXDDG7V7466323",
       "url": "https://gokiawest.aioptics.ca/new/b100d3d1086a.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW",
-      "vin": "KNDPXDDG8V7465956",
-      "url": "https://gokiawest.aioptics.ca/new/78f0ed6ebf41.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED",
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
       "vin": "KNDPVDDG2V7465621",
       "url": "https://gokiawest.aioptics.ca/new/73a3d2ad5e85.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED",
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
       "vin": "KNDPVDDG4V7466222",
       "url": "https://gokiawest.aioptics.ca/new/43b2b2775f10.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED",
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
       "vin": "KNDPVDDG0V7465598",
       "url": "https://gokiawest.aioptics.ca/new/6899fdd82296.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED",
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
       "vin": "KNDPVDDG8V7465638",
       "url": "https://gokiawest.aioptics.ca/new/9e61e6fc37d1.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
-      "condition": "new"
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia Sportage Hybrid EX Premium AWD",
@@ -7142,17 +6394,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX AWD w-Black Interior",
-      "vin": "KNDPXDDG8V7476732",
-      "url": "https://gokiawest.aioptics.ca/new/f896316123f7.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50473.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid EX Premium AWD",
       "vin": "KNDPVDDG9V7476986",
       "url": "https://gokiawest.aioptics.ca/new/82a9e2da8c9d.html",
@@ -7186,6 +6427,204 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDG6V7462439",
+      "url": "https://gokiawest.aioptics.ca/new/2fc08bc4a464.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG0V7476925",
+      "url": "https://gokiawest.aioptics.ca/new/23713f94b08b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG1V7495290",
+      "url": "https://gokiawest.aioptics.ca/new/ad9216da825c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG8V7495030",
+      "url": "https://gokiawest.aioptics.ca/new/7fc13a833eb7.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG5V7495759",
+      "url": "https://gokiawest.aioptics.ca/new/545dad5510fe.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG2V7494987",
+      "url": "https://gokiawest.aioptics.ca/new/dc3a1b97abf2.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG0V7494986",
+      "url": "https://gokiawest.aioptics.ca/new/8bdaa9280f2e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG1V7495760",
+      "url": "https://gokiawest.aioptics.ca/new/67280ee8a1be.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDGXV7495367",
+      "url": "https://gokiawest.aioptics.ca/new/3fb90f2f8568.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG6V7495365",
+      "url": "https://gokiawest.aioptics.ca/new/2b8629ddd1b5.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG7V7495052",
+      "url": "https://gokiawest.aioptics.ca/new/52cbe792212e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDG8V7495507",
+      "url": "https://gokiawest.aioptics.ca/new/6ca8c3665e0d.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG9V7498552",
+      "url": "https://gokiawest.aioptics.ca/new/c460f68e5e81.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDGXV7498523",
+      "url": "https://gokiawest.aioptics.ca/new/7a23599627c9.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium HEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVO",
+      "vin": "KNDPVDDG7V7498551",
+      "url": "https://gokiawest.aioptics.ca/new/d86585ac4c43.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDG2V7498399",
+      "url": "https://gokiawest.aioptics.ca/new/c525ec7cf1aa.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDG7V7498429",
+      "url": "https://gokiawest.aioptics.ca/new/6f50e7493087.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX HEV | NAVIGATION |SUNROOF | HUD | SURROUND VIEW MONITOR | DIGITAL KEY | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT |",
+      "vin": "KNDPXDDG5V7498560",
+      "url": "https://gokiawest.aioptics.ca/new/77e56c54b07a.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50473.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Kia Sportage Plug-in Hybrid EX PHEV | NAVIGATION | LEATHER |PUSH START | KIA C",
       "vin": "KNDPVDDH7V7416357",
       "url": "https://gokiawest.aioptics.ca/new/a0cbb66e4f8e.html",
@@ -7197,32 +6636,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Plug-in Hybrid EX PHEV | NAVIGATION | LEATHER |PUSH START | KIA C",
+      "name": "2027 Kia Sportage Plug-in Hybrid EX PHEV | NAVIGATION | LEATHER |PUSH START | KIA CONNECT | OTA UPDATES | FORWARD COLLISION AVOIDANCE ASSIST |",
       "vin": "KNDPVDDH4V7416901",
       "url": "https://gokiawest.aioptics.ca/new/ebd8c44b5a3b.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Plug-In Hybrid",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia Sportage Plug-in Hybrid SX PHEV | NAVIGATION |SUNROOF | SURROUND VIEW MONI",
-      "vin": "KNDPXDDH2V7464634",
-      "url": "https://gokiawest.aioptics.ca/new/ca78a8296f58.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Plug-In Hybrid",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Kia Sportage Plug-in Hybrid EX Premium PHEV | NAVIGATION |SUNROOF | AIR COOLED FR SEATS  | LEATHER | KIA CONNECT | OTA UPDATES |",
-      "vin": "KNDPVDDH3V7463143",
-      "url": "https://gokiawest.aioptics.ca/new/b25b3a04edb1.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Plug-In Hybrid",
       "condition": "new",
-      "price": 51366.0,
+      "price": 48966.0,
       "price_currency": "CAD"
     },
     {
@@ -7428,13 +6849,81 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage LX",
-      "vin": "KNDPU3DF2V7559034",
-      "url": "https://gokiawest.aioptics.ca/new/b0ee8a1573c3.html",
+      "name": "2027 Kia Sportage LX | KIA CONNECT | SMART CRUISE CONTROL | HEATED SEATS | LANE KEEP ASSIST | LANE FOLLOWING ASSIST",
+      "vin": "KNDPU3DF6V7572417",
+      "url": "https://gokiawest.aioptics.ca/new/c727f5596a59.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage",
-      "condition": "new"
+      "condition": "new",
+      "price": 34823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage LX | KIA CONNECT | SMART CRUISE CONTROL | HEATED SEATS | LANE KEEP ASSIST | LANE FOLLOWING ASSIST",
+      "vin": "KNDPU3DF2V7572415",
+      "url": "https://gokiawest.aioptics.ca/new/32f510559bdc.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 34823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage LX | KIA CONNECT | AWD | SMART CRUISE CONTROL | HEATED SEATS | LANE KEEP ASSIST | LANE FOLLOWING ASSIST",
+      "vin": "KNDPUCDFXV7572615",
+      "url": "https://gokiawest.aioptics.ca/new/29dbd7744baa.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 36923.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage X-Line | KIA CONNECT | WIRELESS CHARGER | POWER DR SEAT | HEATED STEERING | AWD | SMART CRUISE CONTROL |",
+      "vin": "KNDPUCDF2V7566159",
+      "url": "https://gokiawest.aioptics.ca/new/b6bb06c32570.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 40723.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage EX Premium | KIA CONNECT | LEATHER | POWER TAILGATE | COOLED SEATS | SUNROOF |  WIRELESS CHARGER | POWER DR SEAT | HEATED",
+      "vin": "KNDPVCDF1V7569115",
+      "url": "https://gokiawest.aioptics.ca/new/5087bb2fb968.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 44723.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage LX | KIA CONNECT | SMART CRUISE CONTROL | HEATED SEATS | LANE KEEP ASSIST | LANE FOLLOWING ASSIST",
+      "vin": "KNDPU3DF5V7572957",
+      "url": "https://gokiawest.aioptics.ca/new/b5552c8cb842.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 34823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage LX | KIA CONNECT | AWD | SMART CRUISE CONTROL | HEATED SEATS | LANE KEEP ASSIST | LANE FOLLOWING ASSIST",
+      "vin": "KNDPUCDF2V7573600",
+      "url": "https://gokiawest.aioptics.ca/new/a57ce98ff5eb.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 36923.0,
+      "price_currency": "CAD"
     }
   ]
 }
