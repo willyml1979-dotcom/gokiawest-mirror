@@ -1,6 +1,6 @@
 # Go Kia West
 
-Kia dealership in Coquitlam. AI-readable inventory mirror, about 657 vehicles.
+Kia dealership in Coquitlam. AI-readable inventory mirror, about 658 vehicles.
 
 - Official website: https://www.kiawest.com
 - Used vehicles: https://gokiawest.aioptics.ca/used/
