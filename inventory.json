@@ -1,7 +1,7 @@
 {
   "dealership": "Go Kia West",
-  "generated_at": "2026-12-10T21:42:41",
-  "vehicle_count": 658,
+  "generated_at": "2026-12-11T01:55:33",
+  "vehicle_count": 659,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,21 +17,21 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2004 Chevrolet Aveo",
+      "vin": "KL1TD52604B117952",
+      "url": "https://gokiawest.aioptics.ca/used/3e531f327cd8.html",
+      "year": 2004,
+      "make": "Chevrolet",
+      "model": "Aveo",
+      "condition": "used"
+    },
+    {
       "name": "2008 Ford Explorer Sport Trac WS",
       "vin": "1FMEU53888UA63940",
       "url": "https://gokiawest.aioptics.ca/used/5042a7eca95a.html",
       "year": 2008,
       "make": "Ford",
       "model": "Explorer",
-      "condition": "used"
-    },
-    {
-      "name": "2010 Volkswagen Passat Sedan WS",
-      "vin": "WVWAK9AN0AP043971",
-      "url": "https://gokiawest.aioptics.ca/used/0886dc4fdd4e.html",
-      "year": 2010,
-      "make": "Volkswagen",
-      "model": "Passat",
       "condition": "used"
     },
     {
@@ -99,6 +99,15 @@
       "condition": "used",
       "price": 13998.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Honda Odyssey WS",
+      "vin": "5FNRL5H95FB508182",
+      "url": "https://gokiawest.aioptics.ca/used/2733a2dba8f6.html",
+      "year": 2015,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used"
     },
     {
       "name": "2015 Mercedes-Benz CLA Sedan NAVIGATION | NO REPORTED ACCIDENTS | LEATHER | SUNROOF | HEATED SEATS | PWR MEMORY SEATING",
@@ -178,6 +187,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Nissan Qashqai SV | LOCAL BC VEHICLE | SUNROOF | PUSH START | HEATED SEATS & STEERING | REVERSE CAMERA | INTELLIGENT EMERGENCY BRAKING",
+      "vin": "JN1BJ1CP2HW006253",
+      "url": "https://gokiawest.aioptics.ca/used/9f72a812adfe.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Qashqai",
+      "condition": "used",
+      "price": 15998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Kia Forte Sedan LX+ | LOCAL BC VEHICLE | ANDROID AUTO & APPLE CARPLAY | HEATED SEATS | REVERSE CAMERA | FOG LIGHTS | AUTO HEADLIGHTS",
       "vin": "3KPFL4A78JE251832",
       "url": "https://gokiawest.aioptics.ca/used/1016091c6cd5.html",
@@ -186,17 +206,6 @@
       "model": "Forte",
       "condition": "used",
       "price": 13799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Kia Sportage LX AWD | LOCAL BC VEHICLE | HEATED SEATS | KEYLESS ENTRY | AC | REVERSE CAMERA | HILL ASSIST CONTROL",
-      "vin": "KNDPMCAC6J7307405",
-      "url": "https://gokiawest.aioptics.ca/used/c4907a792cab.html",
-      "year": 2018,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 11998.0,
       "price_currency": "CAD"
     },
     {
@@ -274,17 +283,6 @@
       "model": "Niro Hybrid",
       "condition": "used",
       "price": 17499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Kia Sorento EX Premium | LOCAL BC VEHICLE | LEATHER | BLIND SPOT DETECTION | PWR DR SEAT | 110V INVERTER | HEATED SEATS",
-      "vin": "5XYPHDA50KG504649",
-      "url": "https://gokiawest.aioptics.ca/used/b3bfa90715f6.html",
-      "year": 2019,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 17998.0,
       "price_currency": "CAD"
     },
     {
@@ -424,6 +422,17 @@
       "model": "Telluride",
       "condition": "used",
       "price": 29998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Kia Telluride EX PREMIUM | LOCAL BC VEHICLE | NAVIGATION | SUNROOF | LEATHER | HEATED SEATS & STEERING | SMART POWER TAILGATE",
+      "vin": "5XYP3DHCXLG007998",
+      "url": "https://gokiawest.aioptics.ca/used/680cb6e7f4e2.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Telluride",
+      "condition": "used",
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
